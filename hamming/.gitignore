@@ -1,0 +1,9 @@
+/local-books/
+/.cpcache/
+/.clerk/
+/.nrepl-port
+/public/
+.DS_Store
+*.epub
+*.pdf
+*.html

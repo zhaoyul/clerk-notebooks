@@ -1,0 +1,14 @@
+.cpcache/
+.clerk/
+.clerk-cache/
+.nrepl-port
+target/
+build/
+public/build/
+node_modules/
+__pycache__/
+emmy-lab.html
+Emmy-Browser-Check.html
+local-books/
+resources/book/
+.DS_Store

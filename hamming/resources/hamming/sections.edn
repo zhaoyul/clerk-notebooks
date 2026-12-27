@@ -1,0 +1,255 @@
+[{:key "1.1" :title "1.1 引言" :slug "p01s01" :chapter "P01" :models [{:key "1.1" :kind "section" :title "1.1 引言"}] :equations 3}
+{:key "1.2" :title "1.2 一般意义上的模型" :slug "p01s02" :chapter "P01" :models [{:key "1.2" :kind "section" :title "1.2 一般意义上的模型"}] :equations 0}
+{:key "1.3" :title "1.3 否定频率方法" :slug "p01s03" :chapter "P01" :models [{:key "1.3" :kind "section" :title "1.3 否定频率方法"}] :equations 0}
+{:key "1.4" :title "1.4 单一事件模型" :slug "p01s04" :chapter "P01" :models [{:key "1.4" :kind "section" :title "1.4 单一事件模型"}] :equations 0}
+{:key "1.5" :title "1.5 以对称性作为概率的度量" :slug "p01s05" :chapter "P01" :models [{:key "1.5" :kind "section" :title "1.5 以对称性作为概率的度量"}
+{:key "1.5-1" :kind "example" :title "例 1.5-1 骰子的若干选定点数面"}
+{:key "1.5-2" :kind "example" :title "例 1.5-2 一张点数为 7 的牌"}
+{:key "1.5-3" :kind "example" :title "例 1.5-3 抽到黑桃的概率"}] :equations 5}
+{:key "1.6" :title "1.6 独立性" :slug "p01s06" :chapter "P01" :models [{:key "1.6" :kind "section" :title "1.6 独立性"}
+{:key "1.6-1" :kind "example" :title "例 1.6-1 两枚骰子的样本空间"}
+{:key "1.6-2" :kind "example" :title "例 1.6-2 三枚硬币的样本空间"}
+{:key "1.6-3" :kind "example" :title "例 1.6-3 路径数"}] :equations 6}
+{:key "1.7" :title "1.7 样本空间的子集" :slug "p01s07" :chapter "P01" :models [{:key "1.7" :kind "section" :title "1.7 样本空间的子集"}
+{:key "1.7-1" :kind "example" :title "例 1.7-1 三次抛硬币恰好出现一次正面"}
+{:key "1.7-2" :kind "example" :title "例 1.7-2 两枚骰子的点数和"}
+{:key "1.7-side" :kind "aside" :title "插话: 概率尺度"}] :equations 3}
+{:key "1.8" :title "1.8 条件概率" :slug "p01s08" :chapter "P01" :models [{:key "1.8" :kind "section" :title "1.8 条件概率"}
+{:key "1.8-1" :kind "example" :title "例 1.8-1 十次抛掷中至少出现两个正面"}
+{:key "1.8-2" :kind "example" :title "例 1.8-2 两枚骰子的点数和为偶数"}
+{:key "1.8-3" :kind "example" :title "例 1.8-3 已知至少两个正面时恰有三个正面的概率"}] :equations 6}
+{:key "1.9" :title "1.9 随机性" :slug "p01s09" :chapter "P01" :models [{:key "1.9" :kind "section" :title "1.9 随机性"}
+{:key "1.9-1" :kind "example" :title "例 1.9-1 两枚金币问题"}
+{:key "1.9-2" :kind "example" :title "例 1.9-2 两个孩子问题"}
+{:key "1.9-3" :kind "example" :title "例 1.9-3 四张牌的一副牌"}
+{:key "1.9-4" :kind "example" :title "例 1.9-4 双面都是正面的硬币"}
+{:key "1.9-5" :kind "example" :title "例 1.9-5 没有信息"}
+{:key "1.9-6" :kind "example" :title "例 1.9-6 生日问题"}
+{:key "1.9-7" :kind "example" :title "例 1.9-7 重合的一般情形"}
+{:key "1.9-8" :kind "example" :title "例 1.9-8 信息取决于你的知识状态"}] :equations 32}
+{:key "1.10" :title "1.10 对模型的批判" :slug "p01s10" :chapter "P01" :models [{:key "1.10" :kind "section" :title "1.10 对模型的批判"}] :equations 0}
+{:key "1.A" :title "附录 1.A 和的界" :slug "p01sa" :chapter "P01" :models [{:key "1.A" :kind "section" :title "附录 1.A 和的界"}] :equations 33}
+{:key "1.B" :title "附录 1.B 一个有用的界" :slug "p01sb" :chapter "P01" :models [{:key "1.B" :kind "section" :title "附录 1.B 一个有用的界"}] :equations 8}
+{:key "2.1" :title "2.1 引言" :slug "p02s01" :chapter "P02" :models [{:key "2.1" :kind "section" :title "2.1 引言"}] :equations 2}
+{:key "2.2" :title "2.2 排列" :slug "p02s02" :chapter "P02" :models [{:key "2.2" :kind "section" :title "2.2 排列"}
+{:key "2.2-1" :kind "example" :title "例 2.2-1 把 3 本书排在书架上"}
+{:key "2.2-2" :kind "example" :title "例 2.2-2 把 6 本书排在书架上"}
+{:key "2.2-3" :kind "example" :title "例 2.2-3 把 10 本书排在书架上"}
+{:key "2.2-4" :kind "example" :title "例 2.2-4 三个物品中有两个相同"}
+{:key "2.2-5" :kind "example" :title "例 2.2-5 另一种相同物品的情形"}] :equations 25}
+{:key "2.3" :title "2.3 组合" :slug "p02s03" :chapter "P02" :models [{:key "2.3" :kind "section" :title "2.3 组合"}
+{:key "2.3-1" :kind "example" :title "例 2.3-1 二项式系数之和"}
+{:key "2.3-2" :kind "example" :title "例 2.3-2 桥牌牌手"}
+{:key "2.3-3" :kind "example" :title "例 2.3-3 7 本书中取 3 本"}
+{:key "2.3-4" :kind "example" :title "例 2.3-4 抛掷硬币 2n 次恰有 n 次正面的概率"}
+{:key "2.3-5" :kind "example" :title "例 2.3-5 桥牌中缺少一种花色的概率"}
+{:key "2.3-6" :kind "example" :title "例 2.3-6 把相同物品放入箱子"}
+{:key "2.3-7" :kind "example" :title "例 2.3-7 每个箱子至少一个"}] :equations 30}
+{:key "2.4" :title "2.4 二项分布: Bernoulli 试验" :slug "p02s04" :chapter "P02" :models [{:key "2.4" :kind "section" :title "2.4 二项分布: Bernoulli 试验"}
+{:key "2.4-1" :kind "example" :title "例 2.4-1 零件检验"}
+{:key "2.4-2" :kind "example" :title "例 2.4-2 续"}
+{:key "2.4-3" :kind "example" :title "例 2.4-3 软盘"}
+{:key "2.4-4" :kind "example" :title "例 2.4-4 三个骰子点数和的分布"}
+{:key "2.4-5" :kind "example" :title "例 2.4-5 Bose-Einstein 统计"}
+{:key "2.4-6" :kind "example" :title "例 2.4-6 Fermi-Dirac 统计"}] :equations 35}
+{:key "2.5" :title "2.5 随机变量, 均值与期望值" :slug "p02s05" :chapter "P02" :models [{:key "2.5" :kind "section" :title "2.5 随机变量, 均值与期望值"}
+{:key "2.5-1" :kind "example" :title "例 2.5-1 掷骰子的期望值, 即均值"}
+{:key "2.5-2" :kind "example" :title "例 2.5-2 抛硬币的期望值"}
+{:key "2.5-3" :kind "example" :title "例 2.5-3 两个骰子的点数和"}
+{:key "2.5-4" :kind "example" :title "例 2.5-4 对未知偏置下注"}
+{:key "2.5-side" :kind "aside" :title "数学插话: 整数幂之和"}] :equations 29}
+{:key "2.6" :title "2.6 方差" :slug "p02s06" :chapter "P02" :models [{:key "2.6" :kind "section" :title "2.6 方差"}
+{:key "2.6-1" :kind "example" :title "例 2.6-1 一个骰子的方差"}
+{:key "2.6-2" :kind "example" :title "例 2.6-2 M 个等可能结果的方差"}
+{:key "2.6-3" :kind "example" :title "例 2.6-3 n 个骰子点数和的方差"}] :equations 45}
+{:key "2.7" :title "2.7 生成函数" :slug "p02s07" :chapter "P02" :models [{:key "2.7" :kind "section" :title "2.7 生成函数"}
+{:key "2.7-1" :kind "example" :title "例 2.7-1 二项分布的均值和方差"}
+{:key "2.7-2" :kind "example" :title "例 2.7-2 再看二项分布"}
+{:key "2.7-3" :kind "example" :title "例 2.7-3 三个骰子点数和的分布"}] :equations 39}
+{:key "2.8" :title "2.8 弱大数定律" :slug "p02s08" :chapter "P02" :models [{:key "2.8" :kind "section" :title "2.8 弱大数定律"}] :equations 12}
+{:key "2.9" :title "2.9 概率的统计赋值" :slug "p02s09" :chapter "P02" :models [{:key "2.9" :kind "section" :title "2.9 概率的统计赋值"}
+{:key "2.9-1" :kind "example" :title "例 2.9-1 硬币检验与 Monte Carlo 方法"}
+{:key "2.9-2" :kind "example" :title "例 2.9-2 德梅雷骑士问题"}] :equations 11}
+{:key "2.10" :title "2.10 信息的表示" :slug "p02s10" :chapter "P02" :models [{:key "2.10" :kind "section" :title "2.10 信息的表示"}] :equations 4}
+{:key "2.11" :title "2.11 总结" :slug "p02s11" :chapter "P02" :models [{:key "2.11" :kind "section" :title "2.11 总结"}] :equations 0}
+{:key "2.A" :title "附录 2.A 弱大数定律的推导" :slug "p02sa" :chapter "P02" :models [{:key "2.A" :kind "section" :title "附录 2.A 弱大数定律的推导"}] :equations 13}
+{:key "2.B" :title "附录 2.B 有用的二项式恒等式" :slug "p02sb" :chapter "P02" :models [{:key "2.B" :kind "section" :title "附录 2.B 有用的二项式恒等式"}] :equations 9}
+{:key "3.1" :title "3.1 五种方法" :slug "p03s01" :chapter "P03" :models [{:key "3.1" :kind "section" :title "3.1 五种方法"}
+{:key "3.1-1" :kind "example" :title "例 3.1-1 电梯问题, 五种解法"}] :equations 23}
+{:key "3.2" :title "3.2 总样本空间与公平游戏" :slug "p03s02" :chapter "P03" :models [{:key "3.2" :kind "section" :title "3.2 总样本空间与公平游戏"}
+{:key "3.2-1" :kind "example" :title "例 3.2-1 猜硬币(Matching Pennies)"}
+{:key "3.2-2" :kind "example" :title "例 3.2-2 有偏硬币"}
+{:key "3.2-3" :kind "example" :title "例 3.2-3 抽奖与彩票"}
+{:key "3.2-4" :kind "example" :title "例 3.2-4 抽奖中应该买多少张票"}] :equations 22}
+{:key "3.3" :title "3.3 枚举" :slug "p03s03" :chapter "P03" :models [{:key "3.3" :kind "section" :title "3.3 枚举"}
+{:key "3.3-1" :kind "example" :title "例 3.3-1 六骰子游戏"}
+{:key "3.3-2" :kind "example" :title "例 3.3-2 三个骰子之和"}] :equations 12}
+{:key "3.4" :title "3.4 历史方法" :slug "p03s04" :chapter "P03" :models [{:key "3.4" :kind "section" :title "3.4 历史方法"}
+{:key "3.4-1" :kind "example" :title "例 3.4-1 分赌注问题"}
+{:key "3.4-2" :kind "example" :title "例 3.4-2 有偏的三分制比赛"}
+{:key "3.4-3" :kind "example" :title "例 3.4-3 估计偏差"}] :equations 0}
+{:key "3.5" :title "3.5 递归方法" :slug "p03s05" :chapter "P03" :models [{:key "3.5" :kind "section" :title "3.5 递归方法"}
+{:key "3.5-1" :kind "example" :title "例 3.5-1 排列"}
+{:key "3.5-2" :kind "example" :title "例 3.5-2 连续正面"}
+{:key "3.5-3" :kind "example" :title "例 3.5-3 N 枚有偏硬币"}
+{:key "3.5-4" :kind "example" :title "例 3.5-4 随机分发筹码"}
+{:key "3.5-5" :kind "example" :title "例 3.5-5 赌徒破产问题"}] :equations 54}
+{:key "3.6" :title "3.6 随机变量方法" :slug "p03s06" :chapter "P03" :models [{:key "3.6" :kind "section" :title "3.6 随机变量方法"}
+{:key "3.6-1" :kind "example" :title "例 3.6-1 成双的袜子"}
+{:key "3.6-2" :kind "example" :title "例 3.6-2 相遇问题, Problem de Rencontre"}
+{:key "3.6-3" :kind "example" :title "例 3.6-3 从 N 个对象中抽取 N 次"}] :equations 19}
+{:key "3.7" :title "3.7 对\"公平游戏\"概念的批判" :slug "p03s07" :chapter "P03" :models [{:key "3.7" :kind "section" :title "3.7 对\"公平游戏\"概念的批判"}] :equations 0}
+{:key "3.8" :title "3.8 Bernoulli 评价" :slug "p03s08" :chapter "P03" :models [{:key "3.8" :kind "section" :title "3.8 Bernoulli 评价"}
+{:key "3.8-side" :kind "aside" :title "数学旁注: 对数展开"}
+{:key "3.8-1" :kind "example" :title "例 3.8-1 抛硬币"}
+{:key "3.8-2" :kind "example" :title "例 3.8-2 对称支付"}
+{:key "3.8-3" :kind "example" :title "例 3.8-3 公平游戏"}
+{:key "3.8-4" :kind "example" :title "例 3.8-4 保险, 理想情形, 无额外成本"}] :equations 23}
+{:key "3.9" :title "3.9 稳健性" :slug "p03s09" :chapter "P03" :models [{:key "3.9" :kind "section" :title "3.9 稳健性"}
+{:key "3.9-1" :kind "example" :title "例 3.9-1 稳健的生日问题"}
+{:key "3.9-2" :kind "example" :title "例 3.9-2 稳健的电梯问题"}
+{:key "3.9-3" :kind "example" :title "例 3.9-3 生日问题的一个变体"}
+{:key "3.9-4" :kind "example" :title "例 3.9-4 生日问题变体的模拟"}] :equations 39}
+{:key "3.10" :title "3.10 容斥原理" :slug "p03s10" :chapter "P03" :models [{:key "3.10" :kind "section" :title "3.10 容斥原理"}
+{:key "3.10-1" :kind "example" :title "例 3.10-1 排印错误"}
+{:key "3.10-2" :kind "example" :title "例 3.10-2 动物种群"}
+{:key "3.10-3" :kind "example" :title "例 3.10-3 多次抽样的稳健性"}
+{:key "3.10-4" :kind "example" :title "例 3.10-4 数的整除性"}] :equations 22}
+{:key "3.11" :title "3.11 总结" :slug "p03s11" :chapter "P03" :models [{:key "3.11" :kind "section" :title "3.11 总结"}] :equations 1}
+{:key "4.1" :title "4.1 引言" :slug "p04s01" :chapter "P04" :models [{:key "4.1" :kind "section" :title "4.1 引言"}
+{:key "4.1-side" :kind "aside" :title "数学插曲: 无穷和"}] :equations 23}
+{:key "4.2" :title "4.2 伯努利试验" :slug "p04s02" :chapter "P04" :models [{:key "4.2" :kind "section" :title "4.2 伯努利试验"}
+{:key "4.2-1" :kind "example" :title "例 4.2-1 首次发生"}
+{:key "4.2-2" :kind "example" :title "例 4.2-2 二元选择的 Monte Carlo 检验"}
+{:key "4.2-3" :kind "example" :title "例 4.2-3 骰子的六个面全部出现"}
+{:key "4.2-4" :kind "example" :title "例 4.2-4 Monte Carlo 估计"}
+{:key "4.2-5" :kind "example" :title "例 4.2-5 收集卡片"}
+{:key "4.2-6" :kind "example" :title "例 4.2-6 几何分布的不变性原理"}
+{:key "4.2-7" :kind "example" :title "例 4.2-7 第一次和第二次失败"}
+{:key "4.2-8" :kind "example" :title "例 4.2-8 一个家庭中男孩的数量"}
+{:key "4.2-9" :kind "example" :title "例 4.2-9 事件 A 先于事件 B 发生的概率"}
+{:key "4.2-10" :kind "example" :title "例 4.2-10 Craps 骰子游戏"}] :equations 51}
+{:key "4.3" :title "4.3 应采取的策略" :slug "p04s03" :chapter "P04" :models [{:key "4.3" :kind "section" :title "4.3 应采取的策略"}] :equations 0}
+{:key "4.4" :title "4.4 状态图" :slug "p04s04" :chapter "P04" :models [{:key "4.4" :kind "section" :title "4.4 状态图"}
+{:key "4.4-1" :kind "example" :title "例 4.4-1 连续两个正面"}
+{:key "4.4-2" :kind "example" :title "例 4.4-2 连续三个正面"}] :equations 51}
+{:key "4.5" :title "4.5 状态图的生成函数" :slug "p04s05" :chapter "P04" :models [{:key "4.5" :kind "section" :title "4.5 状态图的生成函数"}
+{:key "4.5-1" :kind "example" :title "例 4.5-1 再看骰子的六个面"}] :equations 19}
+{:key "4.6" :title "4.6 展开有理生成函数" :slug "p04s06" :chapter "P04" :models [{:key "4.6" :kind "section" :title "4.6 展开有理生成函数"}] :equations 8}
+{:key "4.7" :title "4.7 检查解" :slug "p04s07" :chapter "P04" :models [{:key "4.7" :kind "section" :title "4.7 检查解"}
+{:key "4.7-1" :kind "example" :title "例 4.7-1 连续三个正面"}] :equations 12}
+{:key "4.8" :title "4.8 悖论" :slug "p04s08" :chapter "P04" :models [{:key "4.8" :kind "section" :title "4.8 悖论"}
+{:key "4.8-1" :kind "example" :title "例 4.8-1 St. Petersburg 悖论"}
+{:key "4.8-2" :kind "example" :title "例 4.8-2 Castle Point 悖论"}
+{:key "4.8-3" :kind "example" :title "例 4.8-3 装有黑白球的罐子"}] :equations 15}
+{:key "4.9" :title "4.9 总结" :slug "p04s09" :chapter "P04" :models [{:key "4.9" :kind "section" :title "4.9 总结"}] :equations 0}
+{:key "4.A" :title "附录 4.A 线性差分方程" :slug "p04sa" :chapter "P04" :models [{:key "4.A" :kind "section" :title "附录 4.A 线性差分方程"}] :equations 22}
+{:key "5.1" :title "5.1 实数系统的一种哲学" :slug "p05s01" :chapter "P05" :models [{:key "5.1" :kind "section" :title "5.1 实数系统的一种哲学"}] :equations 3}
+{:key "5.2" :title "5.2 一些最初的例子" :slug "p05s02" :chapter "P05" :models [{:key "5.2" :kind "section" :title "5.2 一些最初的例子"}
+{:key "5.2-1" :kind "example" :title "例 5.2-1 到河流的距离"}
+{:key "5.2-2" :kind "example" :title "例 5.2-2 第二次随机选择方向"}
+{:key "5.2-3" :kind "example" :title "例 5.2-3 折断的木棍"}
+{:key "5.2-4" :kind "example" :title "例 5.2-4 Buffon 投针问题"}
+{:key "5.2-5" :kind "example" :title "例 5.2-5 另一种 Monte Carlo π 估计"}
+{:key "5.2-6" :kind "example" :title "例 5.2-6 单位区间的均值和方差"}] :equations 29}
+{:key "5.3" :title "5.3 一些悖论" :slug "p05s03" :chapter "P05" :models [{:key "5.3" :kind "section" :title "5.3 一些悖论"}
+{:key "5.3-1" :kind "example" :title "例 5.3-1 Bertrand 悖论"}
+{:key "5.3-2" :kind "example" :title "例 5.3-2 随机钝角三角形"}
+{:key "5.3-3" :kind "example" :title "例 5.3-3 一个随机游戏"}] :equations 29}
+{:key "5.4" :title "5.4 正态分布" :slug "p05s04" :chapter "P05" :models [{:key "5.4" :kind "section" :title "5.4 正态分布"}
+{:key "5.4-1" :kind "example" :title "例 5.4-1 Herschel 对正态分布的推导"}
+{:key "5.4-2" :kind "example" :title "例 5.4-2 到随机点的距离"}
+{:key "5.4-3" :kind "example" :title "例 5.4-3 来自正态分布的两个随机样本"}] :equations 31}
+{:key "5.5" :title "5.5 数的分布" :slug "p05s05" :chapter "P05" :models [{:key "5.5" :kind "section" :title "5.5 数的分布"}
+{:key "5.5-1" :kind "example" :title "例 5.5-1 一般乘积"}
+{:key "5.5-2" :kind "example" :title "例 5.5-2 倒数分布的保持性"}
+{:key "5.5-3" :kind "example" :title "例 5.5-3 移位的概率"}
+{:key "5.5-4" :kind "example" :title "例 5.5-4 一般商"}] :equations 19}
+{:key "5.6" :title "5.6 向倒数分布的收敛" :slug "p05s06" :chapter "P05" :models [{:key "5.6" :kind "section" :title "5.6 向倒数分布的收敛"}
+{:key "5.6-1" :kind "example" :title "例 5.6-1 两个平坦分布随机数的乘积"}
+{:key "5.6-2" :kind "example" :title "例 5.6-2 一般情况下向倒数分布的逼近"}
+{:key "5.6-3" :kind "example" :title "例 5.6-3 从平坦分布出发的逼近"}
+{:key "5.6-4" :kind "example" :title "例 5.6-4 平坦分布乘积的数值计算"}] :equations 13}
+{:key "5.7" :title "5.7 随机时间" :slug "p05s07" :chapter "P05" :models [{:key "5.7" :kind "section" :title "5.7 随机时间"}
+{:key "5.7-1" :kind "example" :title "例 5.7-1 正弦运动"}
+{:key "5.7-2" :kind "example" :title "例 5.7-2 时间中的随机事件"}
+{:key "5.7-3" :kind "example" :title "例 5.7-3 混合物"}] :equations 18}
+{:key "5.8" :title "5.8 死时间" :slug "p05s08" :chapter "P05" :models [{:key "5.8" :kind "section" :title "5.8 死时间"}] :equations 0}
+{:key "5.9" :title "5.9 时间中的 Poisson 分布" :slug "p05s09" :chapter "P05" :models [{:key "5.9" :kind "section" :title "5.9 时间中的 Poisson 分布"}
+{:key "5.9-1" :kind "example" :title "例 5.9-1 状态概率 pn(t) 的形状"}] :equations 17}
+{:key "5.10" :title "5.10 排队理论" :slug "p05s10" :chapter "P05" :models [{:key "5.10" :kind "section" :title "5.10 排队理论"}] :equations 16}
+{:key "5.11" :title "5.11 生灭系统" :slug "p05s11" :chapter "P05" :models [{:key "5.11" :kind "section" :title "5.11 生灭系统"}] :equations 8}
+{:key "5.12" :title "5.12 总结" :slug "p05s12" :chapter "P05" :models [{:key "5.12" :kind "section" :title "5.12 总结"}] :equations 0}
+{:key "6.1" :title "6.1 机械概率" :slug "p06s01" :chapter "P06" :models [{:key "6.1" :kind "section" :title "6.1 机械概率"}] :equations 1}
+{:key "6.2" :title "6.2 实验结果" :slug "p06s02" :chapter "P06" :models [{:key "6.2" :kind "section" :title "6.2 实验结果"}] :equations 3}
+{:key "6.3" :title "6.3 数学概率" :slug "p06s03" :chapter "P06" :models [{:key "6.3" :kind "section" :title "6.3 数学概率"}] :equations 8}
+{:key "6.4" :title "6.4 逻辑概率" :slug "p06s04" :chapter "P06" :models [{:key "6.4" :kind "section" :title "6.4 逻辑概率"}] :equations 0}
+{:key "6.5" :title "6.5 稳健性" :slug "p06s05" :chapter "P06" :models [{:key "6.5" :kind "section" :title "6.5 稳健性"}] :equations 4}
+{:key "6.6" :title "6.6 自然变量" :slug "p06s06" :chapter "P06" :models [{:key "6.6" :kind "section" :title "6.6 自然变量"}] :equations 1}
+{:key "6.7" :title "6.7 总结" :slug "p06s07" :chapter "P06" :models [{:key "6.7" :kind "section" :title "6.7 总结"}] :equations 0}
+{:key "7.1" :title "7.1 什么是熵?" :slug "p07s01" :chapter "P07" :models [{:key "7.1" :kind "section" :title "7.1 什么是熵?"}] :equations 5}
+{:key "7.2" :title "7.2 Shannon 熵" :slug "p07s02" :chapter "P07" :models [{:key "7.2" :kind "section" :title "7.2 Shannon 熵"}
+{:key "7.2-1" :kind "example" :title "例 7.2-1 一次熵的计算"}
+{:key "7.2-2" :kind "example" :title "例 7.2-2 均匀分布的熵"}] :equations 32}
+{:key "7.3" :title "7.3 熵函数的一些数学性质" :slug "p07s03" :chapter "P07" :models [{:key "7.3" :kind "section" :title "7.3 熵函数的一些数学性质"}
+{:key "7.3-1" :kind "example" :title "例 7.3-1 对数不等式"}
+{:key "7.3-2" :kind "example" :title "例 7.3-2 Gibbs 不等式"}
+{:key "7.3-3" :kind "example" :title "例 7.3-3 独立随机变量的熵"}
+{:key "7.3-4" :kind "example" :title "例 7.3-4 合并项目会降低熵"}] :equations 16}
+{:key "7.4" :title "7.4 一些简单应用" :slug "p07s04" :chapter "P07" :models [{:key "7.4" :kind "section" :title "7.4 一些简单应用"}
+{:key "7.4-1" :kind "example" :title "例 7.4-1 最大熵分布"}
+{:key "7.4-2" :kind "example" :title "例 7.4-2 单次二元选择的熵"}
+{:key "7.4-3" :kind "example" :title "例 7.4-3 重复二元试验的熵"}
+{:key "7.4-4" :kind "example" :title "例 7.4-4 首次失败时间的熵"}
+{:key "7.4-5" :kind "example" :title "例 7.4-5 一个具有无穷熵的离散分布"}] :equations 22}
+{:key "7.5" :title "7.5 最大熵原理" :slug "p07s05" :chapter "P07" :models [{:key "7.5" :kind "section" :title "7.5 最大熵原理"}
+{:key "7.5-1" :kind "example" :title "例 7.5-1 边缘分布"}
+{:key "7.5-2" :kind "example" :title "例 7.5-2 Jaynes 的例子"}
+{:key "7.5-3" :kind "example" :title "例 7.5-3 Jaynes 例子的扩展"}] :equations 35}
+{:key "7.6" :title "7.6 总结" :slug "p07s06" :chapter "P07" :models [{:key "7.6" :kind "section" :title "7.6 总结"}] :equations 0}
+{:key "8.1" :title "8.1 一般性说明" :slug "p08s01" :chapter "P08" :models [{:key "8.1" :kind "section" :title "8.1 一般性说明"}] :equations 0}
+{:key "8.2" :title "8.2 回顾" :slug "p08s02" :chapter "P08" :models [{:key "8.2" :kind "section" :title "8.2 回顾"}] :equations 1}
+{:key "8.3" :title "8.3 最大似然" :slug "p08s03" :chapter "P08" :models [{:key "8.3" :kind "section" :title "8.3 最大似然"}
+{:key "8.3-1" :kind "example" :title "例 8.3-1 二元选择中的最大似然"}
+{:key "8.3-2" :kind "example" :title "例 8.3-2 最小二乘"}
+{:key "8.3-3" :kind "example" :title "例 8.3-3 与尺度无关"}] :equations 10}
+{:key "8.4" :title "8.4 von Mises 的概率" :slug "p08s04" :chapter "P08" :models [{:key "8.4" :kind "section" :title "8.4 von Mises 的概率"}] :equations 0}
+{:key "8.5" :title "8.5 数学方法" :slug "p08s05" :chapter "P08" :models [{:key "8.5" :kind "section" :title "8.5 数学方法"}] :equations 3}
+{:key "8.6" :title "8.6 统计方法" :slug "p08s06" :chapter "P08" :models [{:key "8.6" :kind "section" :title "8.6 统计方法"}] :equations 0}
+{:key "8.7" :title "8.7 当均值不存在时" :slug "p08s07" :chapter "P08" :models [{:key "8.7" :kind "section" :title "8.7 当均值不存在时"}
+{:key "8.7-1" :kind "example" :title "例 8.7-1 Cauchy 分布"}] :equations 23}
+{:key "8.8" :title "8.8 把概率看作逻辑的扩展" :slug "p08s08" :chapter "P08" :models [{:key "8.8" :kind "section" :title "8.8 把概率看作逻辑的扩展"}
+{:key "8.8-1" :kind "example" :title "例 8.8-1 四个说谎者"}] :equations 1}
+{:key "8.9" :title "8.9 di Finetti" :slug "p08s09" :chapter "P08" :models [{:key "8.9" :kind "section" :title "8.9 di Finetti"}] :equations 0}
+{:key "8.10" :title "8.10 主观概率" :slug "p08s10" :chapter "P08" :models [{:key "8.10" :kind "section" :title "8.10 主观概率"}] :equations 0}
+{:key "8.11" :title "8.11 模糊概率" :slug "p08s11" :chapter "P08" :models [{:key "8.11" :kind "section" :title "8.11 模糊概率"}] :equations 0}
+{:key "8.12" :title "8.12 科学中的概率" :slug "p08s12" :chapter "P08" :models [{:key "8.12" :kind "section" :title "8.12 科学中的概率"}] :equations 2}
+{:key "8.13" :title "8.13 复概率" :slug "p08s13" :chapter "P08" :models [{:key "8.13" :kind "section" :title "8.13 复概率"}] :equations 4}
+{:key "8.14" :title "8.14 总结" :slug "p08s14" :chapter "P08" :models [{:key "8.14" :kind "section" :title "8.14 总结"}] :equations 3}
+{:key "9.1" :title "9.1 引言" :slug "p09s01" :chapter "P09" :models [{:key "9.1" :kind "section" :title "9.1 引言"}] :equations 6}
+{:key "9.2" :title "9.2 正态分布" :slug "p09s02" :chapter "P09" :models [{:key "9.2" :kind "section" :title "9.2 正态分布"}
+{:key "9.2-1" :kind "example" :title "例 9.2-1 单峰分布的近似"}] :equations 13}
+{:key "9.3" :title "9.3 当 p=1/2 时的二项近似" :slug "p09s03" :chapter "P09" :models [{:key "9.3" :kind "section" :title "9.3 当 p=1/2 时的二项近似"}
+{:key "9.3-1" :kind "example" :title "例 9.3-1 二项和"}
+{:key "9.3-2" :kind "example" :title "例 9.3-2 非对称区间上的二项和"}] :equations 29}
+{:key "9.4" :title "9.4 用正态分布作近似" :slug "p09s04" :chapter "P09" :models [{:key "9.4" :kind "section" :title "9.4 用正态分布作近似"}
+{:key "9.4-1" :kind "example" :title "例 9.4-1 对偏斜分布的正态近似"}
+{:key "9.4-2" :kind "example" :title "例 9.4-2 对二项分布的近似"}] :equations 5}
+{:key "9.5" :title "9.5 正态分布的另一种推导" :slug "p09s05" :chapter "P09" :models [{:key "9.5" :kind "section" :title "9.5 正态分布的另一种推导"}] :equations 4}
+{:key "9.6" :title "9.6 随机时间" :slug "p09s06" :chapter "P09" :models [{:key "9.6" :kind "section" :title "9.6 随机时间"}] :equations 0}
+{:key "9.7" :title "9.7 Zipf 分布" :slug "p09s07" :chapter "P09" :models [{:key "9.7" :kind "section" :title "9.7 Zipf 分布"}] :equations 3}
+{:key "9.8" :title "9.8 总结" :slug "p09s08" :chapter "P09" :models [{:key "9.8" :kind "section" :title "9.8 总结"}] :equations 0}
+{:key "10.1" :title "10.1 引言" :slug "p10s01" :chapter "P10" :models [{:key "10.1" :kind "section" :title "10.1 引言"}] :equations 0}
+{:key "10.2" :title "10.2 用于检查的模拟" :slug "p10s02" :chapter "P10" :models [{:key "10.2" :kind "section" :title "10.2 用于检查的模拟"}] :equations 0}
+{:key "10.3" :title "10.3 当你无法计算结果时" :slug "p10s03" :chapter "P10" :models [{:key "10.3" :kind "section" :title "10.3 当你无法计算结果时"}
+{:key "10.3-1" :kind "example" :title "例 10.3-1 圆内的随机三角形"}] :equations 3}
+{:key "10.4" :title "10.4 直接模拟" :slug "p10s04" :chapter "P10" :models [{:key "10.4" :kind "section" :title "10.4 直接模拟"}] :equations 0}
+{:key "10.5" :title "10.5 使用一些建模" :slug "p10s05" :chapter "P10" :models [{:key "10.5" :kind "section" :title "10.5 使用一些建模"}] :equations 0}
+{:key "10.6" :title "10.6 思维模拟" :slug "p10s06" :chapter "P10" :models [{:key "10.6" :kind "section" :title "10.6 思维模拟"}] :equations 0}
+{:key "10.7" :title "10.7 Monte Carlo 方法" :slug "p10s07" :chapter "P10" :models [{:key "10.7" :kind "section" :title "10.7 Monte Carlo 方法"}] :equations 0}
+{:key "10.8" :title "10.8 一些简单分布" :slug "p10s08" :chapter "P10" :models [{:key "10.8" :kind "section" :title "10.8 一些简单分布"}
+{:key "10.8-1" :kind "example" :title "例 10.8-1 指数分布"}
+{:key "10.8-2" :kind "example" :title "例 10.8-2 正态分布"}
+{:key "10.8-3" :kind "example" :title "例 10.8-3 倒数分布"}] :equations 8}
+{:key "10.9" :title "10.9 关于大量模拟程序设计的若干说明" :slug "p10s09" :chapter "P10" :models [{:key "10.9" :kind "section" :title "10.9 关于大量模拟程序设计的若干说明"}] :equations 0}
+{:key "10.10" :title "10.10 总结" :slug "p10s10" :chapter "P10" :models [{:key "10.10" :kind "section" :title "10.10 总结"}] :equations 0}]

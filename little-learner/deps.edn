@@ -1,0 +1,7 @@
+{:paths ["src" "resources" "notebooks"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.4"}
+        io.github.nextjournal/clerk {:mvn/version "0.18.1158"}}
+ :aliases
+ {:start {:extra-deps {nrepl/nrepl {:mvn/version "1.3.1"}}
+          :main-opts ["-m" "learner.start"]}
+  :test {:extra-paths ["test"] :main-opts ["-m" "learner.tests"]}}}

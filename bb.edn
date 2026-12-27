@@ -1,0 +1,46 @@
+{:tasks
+ {list
+  {:doc "列出所有 Clerk Notebook 入口、目录与端口"
+   :task (do
+           (println "TARGET           DIR             CLERK  NREPL  DESCRIPTION")
+           (println "---------------  --------------  -----  -----  --------------------------------------------------")
+           (doseq [[target dir clerk-port repl-port desc]
+                   [["hub"            "hub"            "7770" "7870" "统一索引页"]
+                    ["emmy-lab"       "emmy-lab"       "7784" "7884" "Emmy 数学实验室 (20 交互实验 + 教程)"]
+                    ["nature-of-code" "nature-of-code" "7779" "7878" "The Nature of Code 中文实验书 (Quil + 解答)"]
+                    ["sicm"           "sicm-emmy"      "7780" "7880" "SICM 双版可视化读本 (63 实验 / 138 导读)"]
+                    ["emmy-course"    "sicm-emmy"      "7781" "7881" "用 Clojure 学 Emmy (12 课 / 36 实验)"]
+                    ["hamming"        "hamming"        "7782" "7882" "Hamming 双册 (学会学习 + 概率的艺术)"]
+                    ["little-learner" "little-learner" "7783" "7883" "The Little Learner (215 小节 / 396 实验)"]]]
+             (println (format "%-15s  %-14s  %-5s  %-5s  %s"
+                              target dir clerk-port repl-port desc))))}
+
+  test
+  {:doc "运行全部或指定模块的测试 (例如: bb test emmy-lab hamming)"
+   :task (apply shell "bb" "scripts/run_all_tests.clj" *command-line-args*)}
+
+  hub
+  {:doc "启动统一 Clerk 索引页 (http://127.0.0.1:7770)"
+   :task (shell {:dir "hub"} "clojure" "-M:start")}
+
+  start
+  {:doc "启动指定模块 (用法: bb start <target> [http-port] [nrepl-port])"
+   :task (let [[target http-port repl-port] *command-line-args*
+               targets {"hub"            {:dir "hub"            :cmd ["clojure" "-M:start"]}
+                        "emmy-lab"       {:dir "emmy-lab"       :cmd ["clojure" "-M:start"]}
+                        "sicm"           {:dir "sicm-emmy"      :cmd ["clojure" "-M:start"]}
+                        "emmy-course"    {:dir "sicm-emmy"      :cmd ["clojure" "-M:emmy"]}
+                        "hamming"        {:dir "hamming"        :cmd ["clojure" "-M:start"]}
+                        "little-learner" {:dir "little-learner" :cmd ["clojure" "-M:start"]}
+                        "nature-of-code" {:dir "nature-of-code" :cmd ["clojure" "-M:dev"]}}]
+           (if-let [{:keys [dir cmd]} (get targets target)]
+             (let [extra (cond-> []
+                           http-port (conj http-port)
+                           repl-port (conj repl-port))
+                   extra (if (= target "nature-of-code") [] extra)]
+               (apply shell {:dir dir} (concat cmd extra)))
+             (do
+               (binding [*out* *err*]
+                 (println "用法: bb start <target> [http-port] [nrepl-port]")
+                 (println "可选 target:" (clojure.string/join ", " (sort (keys targets)))))
+               (System/exit 1))))}}}

@@ -1,0 +1,450 @@
+[{:key "L01.01" :chapter "L01" :title "1.1 从第一手经验学习思考方式" :slug "l01s01" :start 1 :end 6 :equations 0 :models [{:index 0 :key "L01-006" :after 6 :title "从一个成功案例中取走什么" :kind "scenario"}]}
+{:key "L01.02" :chapter "L01" :title "1.2 教练, 画家和自己的风格" :slug "l01s02" :start 7 :end 13 :equations 0 :models [{:index 1 :key "L01-009" :after 9 :title "教练可以替你跑一英里吗" :kind "scenario"}
+{:index 2 :key "L01-013" :after 13 :title "会做与会选" :kind "scenario"}]}
+{:key "L01.03" :chapter "L01" :title "1.3 信封背面的估算" :slug "l01s03" :start 14 :end 21 :equations 3 :models [{:index 3 :key "L01-014" :after 14 :title "图书馆要添多少书" :kind "lab"}
+{:index 4 :key "L01-018" :after 18 :title "从科学家人数积分到知识总量" :kind "lab"}
+{:index 5 :key "L01-021" :after 21 :title "历代科学家中仍在世的比例" :kind "lab"}]}
+{:key "L01.04" :chapter "L01" :title "1.4 把常数换成参数" :slug "l01s04" :start 22 :end 27 :equations 2 :models [{:index 6 :key "L01-026" :after 26 :title "反算 90% 需要多长的寿命" :kind "lab"}]}
+{:key "L01.05" :chapter "L01" :title "1.5 过时的知识和下一代的书架" :slug "l01s05" :start 28 :end 31 :equations 0 :models [{:index 7 :key "L01-028" :after 28 :title "从真空管转向晶体管" :kind "lab"}
+{:index 8 :key "L01-030" :after 30 :title "重建两代人面对的知识量表" :kind "lab"}]}
+{:key "L01.06" :chapter "L01" :title "1.6 怎样识别基本原理" :slug "l01s06" :start 32 :end 38 :equations 0 :models [{:index 9 :key "L01-033" :after 33 :title "为计算中心挑一门要补的课" :kind "scenario"}
+{:index 10 :key "L01-038" :after 38 :title "一台新仪器上的三种问题" :kind "scenario"}]}
+{:key "L01.07" :chapter "L01" :title "1.7 长期预测与复利" :slug "l01s07" :start 39 :end 43 :equations 0 :models [{:index 11 :key "L01-043" :after 43 :title "年增 6% 究竟多久翻倍" :kind "lab"}]}
+{:key "L01.08" :chapter "L01" :title "1.8 历史给了我们多少选择" :slug "l01s08" :start 44 :end 50 :equations 0 :models [{:index 12 :key "L01-048" :after 48 :title "历史真的只能这样发生吗" :kind "scenario"}]}
+{:key "L01.09" :chapter "L01" :title "1.9 随机游走与方向" :slug "l01s09" :start 51 :end 54 :equations 0 :models [{:index 13 :key "L01-052" :after 52 :title "醉汉的步数与净位移" :kind "lab"}]}
+{:key "L01.10" :chapter "L01" :title "1.10 可能, 会发生, 值得发生" :slug "l01s10" :start 55 :end 59 :equations 0 :models [{:index 14 :key "L01-059" :after 59 :title "用周五下午审视计算机的未来" :kind "scenario"}]}
+{:key "L01.11" :chapter "L01" :title "1.11 重新划分人与机器的工作" :slug "l01s11" :start 60 :end 65 :equations 0 :models [{:index 15 :key "L01-063" :after 63 :title "把飞机控制任务拆开" :kind "scenario"}]}
+{:key "L02.01" :chapter "L02" :title "2.1 跨大陆电话的放大与再生" :slug "l02s01" :start 1 :end 3 :equations 0 :models [{:index 0 :key "L02-003" :after 3 :title "60 个放大器的名义总增益" :kind "lab"}]}
+{:key "L02.02" :chapter "L02" :title "2.2 集成电路与信息社会" :slug "l02s02" :start 4 :end 5 :equations 0 :models [{:index 1 :key "L02-004" :after 4 :title "互连跨一级要多花多少" :kind "lab"}
+{:index 2 :key "L02-005" :after 5 :title "一本书究竟属于哪种产品" :kind "scenario"}]}
+{:key "L02.03" :chapter "L02" :title "2.3 机械化会改变产品" :slug "l02s03" :start 6 :end 6 :equations 0 :models [{:index 3 :key "L02-006" :after 6 :title "从螺栓到铆接和焊接" :kind "scenario"}]}
+{:key "L02.04" :chapter "L02" :title "2.4 仿真与反馈控制" :slug "l02s04" :start 7 :end 8 :equations 0 :models [{:index 4 :key "L02-007" :after 7 :title "十次实验中几次留给实验室" :kind "lab"}
+{:index 5 :key "L02-008" :after 8 :title "让不稳定过程回到零点" :kind "lab"}]}
+{:key "L02.05" :chapter "L02" :title "2.5 信息如何改变组织" :slug "l02s05" :start 9 :end 11 :equations 0 :models [{:index 6 :key "L02-009" :after 9 :title "数据都能上传, 是否事事上报" :kind "scenario"}
+{:index 7 :key "L02-010" :after 10 :title "计算机在订票和演算中做了什么" :kind "scenario"}
+{:index 8 :key "L02-011" :after 11 :title "检查过时的经验" :kind "scenario"}]}
+{:key "L02.06" :chapter "L02" :title "2.6 从指数增长到饱和" :slug "l02s06" :start 12 :end 18 :equations 3 :models [{:index 9 :key "L02-016" :after 16 :title "无上界增长的解析解" :kind "lab"}
+{:index 10 :key "L02-018" :after 18 :title "给增长加上饱和上限" :kind "lab"}]}
+{:key "L02.07" :chapter "L02" :title "2.7 无量纲化与分离变量" :slug "l02s07" :start 19 :end 23 :equations 2 :models [{:index 11 :key "L02-020" :after 20 :title "用 z 和 x 消去量纲" :kind "lab"}
+{:index 12 :key "L02-023" :after 23 :title "部分分式如何给出 S 形" :kind "lab"}]}
+{:key "L02.08" :chapter "L02" :title "2.8 非对称增长的最大斜率" :slug "l02s08" :start 24 :end 31 :equations 4 :models [{:index 13 :key "L02-031" :after 31 :title "求一般增长律的最大斜率" :kind "lab"}]}
+{:key "L02.09" :chapter "L02" :title "2.9 方向场与有限区间" :slug "l02s09" :start 32 :end 36 :equations 1 :models [{:index 14 :key "L02-033" :after 33 :title "沿水平方向移动解曲线" :kind "lab"}
+{:index 15 :key "L02-036" :after 36 :title "半次幂为何能在有限区间内到顶" :kind "lab"}]}
+{:key "L02.10" :chapter "L02" :title "2.10 多代创新的 S 曲线" :slug "l02s10" :start 37 :end 39 :equations 0 :models [{:index 16 :key "L02-039" :after 39 :title "一代创新能否接上前一代" :kind "lab"}]}
+{:key "L02.11" :chapter "L02" :title "2.11 专用芯片的全部代价" :slug "l02s11" :start 40 :end 43 :equations 0 :models [{:index 17 :key "L02-043" :after 43 :title "买通用芯片还是自行设计" :kind "lab"}]}
+{:key "L03.01" :chapter "L03" :title "3.1 计数器, 对数尺与模拟积分" :slug "l03s01" :start 1 :end 6 :equations 0 :models [{:index 0 :key "L03-003" :after 3 :title "把两段对数刻度接起来" :kind "lab"}
+{:index 1 :key "L03-006" :after 6 :title "机械积分器与电容积分器" :kind "lab"}]}
+{:key "L03.02" :chapter "L03" :title "3.2 用加法制表和乘法" :slug "l03s02" :start 7 :end 12 :equations 0 :models [{:index 2 :key "L03-009" :after 9 :title "用差分机生成一张平方表" :kind "lab"}
+{:index 3 :key "L03-011" :after 11 :title "用移位和重复加法完成乘法" :kind "lab"}]}
+{:key "L03.03" :chapter "L03" :title "3.3 从打孔卡到存储程序" :slug "l03s03" :start 13 :end 20 :equations 0 :models [{:index 4 :key "L03-013" :after 13 :title "人口普查能否赶上下一轮" :kind "lab"}
+{:index 5 :key "L03-017" :after 17 :title "远程终端, 双机和接线板" :kind "scenario"}
+{:index 6 :key "L03-020" :after 20 :title "为什么专家会低估 701 的市场" :kind "scenario"}]}
+{:key "L03.04" :chapter "L03" :title "3.4 把运算速度换算成人的时间" :slug "l03s04" :start 21 :end 26 :equations 0 :models [{:index 7 :key "L03-022" :after 22 :title "同一批运算需要等多久" :kind "lab"}
+{:index 8 :key "L03-026" :after 26 :title "一个世纪的秒数" :kind "lab"}]}
+{:key "L03.05" :chapter "L03" :title "3.5 信号延迟与热约束" :slug "l03s05" :start 27 :end 30 :equations 0 :models [{:index 9 :key "L03-027" :after 27 :title "一个时钟周期能传多远" :kind "lab"}
+{:index 10 :key "L03-029" :after 29 :title "由掺杂比例推器件尺度" :kind "lab"}
+{:index 11 :key "L03-030" :after 30 :title "降低电压能抵消提频吗" :kind "lab"}]}
+{:key "L03.06" :chapter "L03" :title "3.6 怎样检验速度饱和的预测" :slug "l03s06" :start 31 :end 36 :equations 1 :models [{:index 12 :key "L03-035" :after 35 :title "重算洛斯阿拉莫斯的速度拟合" :kind "lab"}]}
+{:key "L03.07" :chapter "L03" :title "3.7 租用还是自建计算中心" :slug "l03s07" :start 37 :end 41 :equations 0 :models [{:index 13 :key "L03-037" :after 37 :title "外租何时比自建贵" :kind "lab"}]}
+{:key "L03.08" :chapter "L03" :title "3.8 从逻辑门到取指循环" :slug "l03s08" :start 42 :end 49 :equations 0 :models [{:index 14 :key "L03-043" :after 43 :title "四位加法器的进位链" :kind "lab"}
+{:index 15 :key "L03-049" :after 49 :title "取指, 执行和条件跳转" :kind "lab"}]}
+{:key "L03.09" :chapter "L03" :title "3.9 位模式与它的意义" :slug "l03s09" :start 50 :end 53 :equations 0 :models [{:index 16 :key "L03-050" :after 50 :title "同一字节能有什么意义" :kind "lab"}]}
+{:key "L04.01" :chapter "L04" :title "4.1 接线板, 磁鼓与自举" :slug "l04s01" :start 1 :end 6 :equations 0 :models [{:index 0 :key "L04-005" :after 5 :title "给下一条指令选磁鼓位置" :kind "lab"}
+{:index 1 :key "L04-006" :after 6 :title "SOAP 用自己优化自己" :kind "lab"}]}
+{:key "L04.02" :chapter "L04" :title "4.2 绝对地址怎样变成符号" :slug "l04s02" :start 7 :end 13 :equations 0 :models [{:index 2 :key "L04-007" :after 7 :title "同一地址的三种写法" :kind "lab"}
+{:index 3 :key "L04-008" :after 8 :title "把遗漏的指令补在远处" :kind "lab"}
+{:index 4 :key "L04-011" :after 11 :title "数学库换了装载位置" :kind "lab"}
+{:index 5 :key "L04-013" :after 13 :title "一百位听众中只有一位感兴趣" :kind "scenario"}]}
+{:key "L04.03" :chapter "L04" :title "4.3 FORTRAN 和监督程序" :slug "l04s03" :start 14 :end 18 :equations 0 :models [{:index 6 :key "L04-016" :after 16 :title "先写 FORTRAN, 再改内循环" :kind "lab"}
+{:index 7 :key "L04-017" :after 17 :title "每次手工换作业要多少钱" :kind "lab"}]}
+{:key "L04.04" :chapter "L04" :title "4.4 虚拟机器与语言习惯" :slug "l04s04" :start 19 :end 23 :equations 0 :models [{:index 8 :key "L04-022" :after 22 :title "公式翻译与面向问题的语言" :kind "scenario"}]}
+{:key "L04.05" :chapter "L04" :title "4.5 从附录里的解释器到设计原则" :slug "l04s05" :start 24 :end 30 :equations 0 :models [{:index 9 :key "L04-025" :after 25 :title "做出来和理解它的通用性" :kind "scenario"}
+{:index 10 :key "L04-030" :after 30 :title "先定四条语言原则, 还是先试内循环" :kind "scenario"}]}
+{:key "L04.06" :chapter "L04" :title "4.6 在 IBM 650 上造一台新机器" :slug "l04s06" :start 31 :end 37 :equations 0 :models [{:index 11 :key "L04-034" :after 34 :title "把十进制机器字拆成 A, op, B, C" :kind "lab"}
+{:index 12 :key "L04-036" :after 36 :title "三位地址能否覆盖两千个寄存器" :kind "lab"}]}
+{:key "L04.07" :chapter "L04" :title "4.7 冗余如何帮助人发现错误" :slug "l04s07" :start 38 :end 44 :equations 0 :models [{:index 13 :key "L04-039" :after 39 :title "冗余究竟占了多少位置" :kind "lab"}
+{:index 14 :key "L04-043" :after 43 :title "面向人机交流的语言实验" :kind "scenario"}]}
+{:key "L04.08" :chapter "L04" :title "4.8 验收, 维护与生产率" :slug "l04s08" :start 45 :end 52 :equations 0 :models [{:index 15 :key "L04-048" :after 48 :title "动笔之前怎样写验收测试" :kind "scenario"}
+{:index 16 :key "L04-051" :after 51 :title "重算软件生产率的累计改进" :kind "lab"}]}
+{:key "L04.09" :chapter "L04" :title "4.9 把学习过程写成可复用程序" :slug "l04s09" :start 53 :end 59 :equations 0 :models [{:index 17 :key "L04-054" :after 54 :title "将反馈写成一条通用更新规则" :kind "lab"}]}
+{:key "L05.01" :chapter "L05" :title "5.1 用演讲训练表达" :slug "l05s01" :start 1 :end 8 :equations 0 :models [{:index 0 :key "L05-005" :after 5 :title "接受 IBM 的晚间邀请吗" :kind "scenario"}
+{:index 1 :key "L05-008" :after 8 :title "同一场报告如何长成三章" :kind "scenario"}]}
+{:key "L05.02" :chapter "L05" :title "5.2 先做难题还是先做便宜的题" :slug "l05s02" :start 9 :end 12 :equations 0 :models [{:index 2 :key "L05-012" :after 12 :title "机器为什么先解难题" :kind "scenario"}]}
+{:key "L05.03" :chapter "L05" :title "5.3 批量生产不同的产品" :slug "l05s03" :start 13 :end 15 :equations 0 :models [{:index 3 :key "L05-013" :after 13 :title "少量标准件能造出几种配置" :kind "lab"}
+{:index 4 :key "L05-014" :after 14 :title "IBM 650 工具能否年内回本" :kind "lab"}]}
+{:key "L05.04" :chapter "L05" :title "5.4 不断接替的应用需求" :slug "l05s04" :start 16 :end 19 :equations 0 :models [{:index 5 :key "L05-018" :after 18 :title "逐项饱和, 总量却持续上升" :kind "lab"}]}
+{:key "L05.05" :chapter "L05" :title "5.5 把计算放进实验过程" :slug "l05s05" :start 20 :end 21 :equations 0 :models [{:index 6 :key "L05-020" :after 20 :title "小计算机为何能提高大设备的产出" :kind "lab"}
+{:index 7 :key "L05-021" :after 21 :title "采集数据之后再走一步" :kind "scenario"}]}
+{:key "L05.06" :chapter "L05" :title "5.6 该冻结数据还是实时更新" :slug "l05s06" :start 22 :end 26 :equations 0 :models [{:index 8 :key "L05-023" :after 23 :title "机翼真的改进了吗" :kind "lab"}
+{:index 9 :key "L05-025" :after 25 :title "周一开会, 为什么两位副总的数字不同" :kind "lab"}
+{:index 10 :key "L05-026" :after 26 :title "物理常数更新后的归因" :kind "scenario"}]}
+{:key "L05.07" :chapter "L05" :title "5.7 通用器件承担专门任务" :slug "l05s07" :start 27 :end 30 :equations 0 :models [{:index 11 :key "L05-030" :after 30 :title "一块通用芯片的专门工作" :kind "scenario"}]}
+{:key "L05.08" :chapter "L05" :title "5.8 从现场维护检验设计" :slug "l05s08" :start 31 :end 34 :equations 0 :models [{:index 12 :key "L05-032" :after 32 :title "把维护者请进设计评审" :kind "scenario"}]}
+{:key "L06.01" :chapter "L06" :title "6.1 模仿人的求解过程" :slug "l06s01" :start 1 :end 3 :equations 0 :models [{:index 0 :key "L06-002" :after 2 :title "渡河解法和人的解题记录" :kind "lab"}
+{:index 1 :key "L06-003" :after 3 :title "从 5 条通用规则到 5 万条" :kind "lab"}]}
+{:key "L06.02" :chapter "L06" :title "6.2 专家能说出自己知道的一切吗" :slug "l06s02" :start 4 :end 9 :equations 0 :models [{:index 2 :key "L06-006" :after 6 :title "把熟练判断写成规则" :kind "scenario"}]}
+{:key "L06.03" :chapter "L06" :title "6.3 把判断放到离问题近的地方" :slug "l06s03" :start 10 :end 13 :equations 0 :models [{:index 3 :key "L06-012" :after 12 :title "火星车等得及地球回复吗" :kind "lab"}]}
+{:key "L06.04" :chapter "L06" :title "6.4 定义与可检验的行为" :slug "l06s04" :start 14 :end 17 :equations 0 :models [{:index 4 :key "L06-015" :after 15 :title "用反例测试定义" :kind "scenario"}
+{:index 5 :key "L06-017" :after 17 :title "隔着电传机猜对多少次" :kind "lab"}]}
+{:key "L06.05" :chapter "L06" :title "6.5 类比, 证据与意识" :slug "l06s05" :start 18 :end 23 :equations 0 :models [{:index 6 :key "L06-022" :after 22 :title "用一个反例能推到哪一步" :kind "scenario"}]}
+{:key "L06.06" :chapter "L06" :title "6.6 为什么用棋局检验程序" :slug "l06s06" :start 24 :end 26 :equations 0 :models [{:index 7 :key "L06-026" :after 26 :title "从 8×8 缩到 6×6" :kind "lab"}]}
+{:key "L06.07" :chapter "L06" :title "6.7 立方棋盘上的 76 条直线" :slug "l06s07" :start 27 :end 29 :equations 0 :models [{:index 8 :key "L06-028" :after 28 :title "数清立方体中的获胜直线" :kind "lab"}]}
+{:key "L06.08" :chapter "L06" :title "6.8 必胜, 阻挡与双重威胁" :slug "l06s08" :start 30 :end 34 :equations 0 :models [{:index 9 :key "L06-032" :after 32 :title "图 6.1 的一步双威胁" :kind "lab"}
+{:index 10 :key "L06-034" :after 34 :title "哪条规则先执行" :kind "scenario"}]}
+{:key "L06.09" :chapter "L06" :title "6.9 让两个版本自己比赛" :slug "l06s09" :start 35 :end 39 :equations 0 :models [{:index 11 :key "L06-035" :after 35 :title "自我对弈十局后选哪个版本" :kind "lab"}]}
+{:key "L07.01" :chapter "L07" :title "7.1 组件与整体行为" :slug "l07s01" :start 1 :end 5 :equations 0 :models [{:index 0 :key "L07-005" :after 5 :title "飞机必须像鸟一样拍翅吗" :kind "scenario"}]}
+{:key "L07.02" :chapter "L07" :title "7.2 一个没有辅助线的几何证明" :slug "l07s02" :start 6 :end 12 :equations 0 :models [{:index 1 :key "L07-007" :after 7 :title "图 7.1 的三种全等证明" :kind "lab"}
+{:index 2 :key "L07-009" :after 9 :title "程序为何能发现作者未见过的证明" :kind "scenario"}]}
+{:key "L07.03" :chapter "L07" :title "7.3 从采样到合成和剪辑" :slug "l07s03" :start 13 :end 18 :equations 0 :models [{:index 3 :key "L07-013" :after 13 :title "同一条波形能否由样点辨认" :kind "lab"}
+{:index 4 :key "L07-015" :after 15 :title "量化把波形压到几级" :kind "lab"}
+{:index 5 :key "L07-017" :after 17 :title "必须所有人同时演对吗" :kind "lab"}]}
+{:key "L07.04" :chapter "L07" :title "7.4 人机分工与代数化简" :slug "l07s04" :start 19 :end 26 :equations 2 :models [{:index 6 :key "L07-020" :after 20 :title "岗位改变与能力改变" :kind "scenario"}
+{:index 7 :key "L07-026" :after 26 :title "两个根式哪个更简单" :kind "lab"}]}
+{:key "L07.05" :chapter "L07" :title "7.5 候选方案和持续监测" :slug "l07s05" :start 27 :end 32 :equations 0 :models [{:index 8 :key "L07-027" :after 27 :title "路线选择中的累计收率" :kind "lab"}
+{:index 9 :key "L07-030" :after 30 :title "机器发出的警报中有多少值得复核" :kind "lab"}
+{:index 10 :key "L07-032" :after 32 :title "连续观察和人工复核" :kind "scenario"}]}
+{:key "L07.06" :chapter "L07" :title "7.6 符号计算的几条路径" :slug "l07s06" :start 33 :end 34 :equations 0 :models [{:index 11 :key "L07-033" :after 33 :title "从高阶导数构造前 20 项" :kind "lab"}
+{:index 12 :key "L07-034" :after 34 :title "找到原函数以后怎么办" :kind "scenario"}]}
+{:key "L07.07" :chapter "L07" :title "7.7 现场机器人与棋局搜索" :slug "l07s07" :start 35 :end 41 :equations 0 :models [{:index 13 :key "L07-037" :after 37 :title "让机器人跨门槛, 还是改环境" :kind "scenario"}
+{:index 14 :key "L07-040" :after 40 :title "赢棋能说明什么" :kind "scenario"}]}
+{:key "L07.08" :chapter "L07" :title "7.8 逻辑新颖和心理新颖" :slug "l07s08" :start 42 :end 46 :equations 0 :models [{:index 15 :key "L07-046" :after 46 :title "随机打字到命中的等待时间" :kind "lab"}]}
+{:key "L07.09" :chapter "L07" :title "7.9 怎样算是在思考" :slug "l07s09" :start 47 :end 54 :equations 0 :models [{:index 16 :key "L07-050" :after 50 :title "三位数乘法中的思考" :kind "scenario"}]}
+{:key "L08.01" :chapter "L08" :title "8.1 第一场讨论如何开始" :slug "l08s01" :start 1 :end 4 :equations 0 :models [{:index 0 :key "L08-002" :after 2 :title "证据最多允许推出什么" :kind "scenario"}
+{:index 1 :key "L08-004" :after 4 :title "最短的思考程序" :kind "scenario"}]}
+{:key "L08.02" :chapter "L08" :title "8.2 生活中的机器依赖" :slug "l08s02" :start 5 :end 6 :equations 0 :models [{:index 2 :key "L08-005" :after 5 :title "能不能拒绝一切机器依赖" :kind "scenario"}
+{:index 3 :key "L08-006" :after 6 :title "交通信号把等待分给谁" :kind "lab"}]}
+{:key "L08.03" :chapter "L08" :title "8.3 专家的边界与人机合作" :slug "l08s03" :start 7 :end 9 :equations 0 :models [{:index 4 :key "L08-007" :after 7 :title "把永远做不到改成一项测试" :kind "scenario"}
+{:index 5 :key "L08-009" :after 9 :title "专家复核能否跟上机器" :kind "lab"}]}
+{:key "L08.04" :chapter "L08" :title "8.4 第二场讨论如何面向未来" :slug "l08s04" :start 10 :end 13 :equations 0 :models [{:index 6 :key "L08-012" :after 12 :title "换一个专业设想未来" :kind "scenario"}
+{:index 7 :key "L08-013" :after 13 :title "站到自己最不同意的一边" :kind "scenario"}]}
+{:key "L09.01" :chapter "L09" :title "9.1 相遇、距离与维数" :slug "l09s01" :start 1 :end 8 :equations 1 :models [{:index 0 :key "L09-003" :after 3 :title "鱼在水面与海中游走" :kind "lab"}
+{:index 1 :key "L09-007" :after 7 :title "长方体对角线的逐维累积" :kind "lab"}]}
+{:key "L09.02" :chapter "L09" :title "9.2 从梯形求积到 Stirling 公式" :slug "l09s02" :start 9 :end 27 :equations 7 :models [{:index 2 :key "L09-020" :after 20 :title "积分如何补回两个端点" :kind "lab"}
+{:index 3 :key "L09-024" :after 24 :title "恢复指数和未知常数" :kind "lab"}
+{:index 4 :key "L09-027" :after 27 :title "重算 Stirling 表" :kind "lab"}]}
+{:key "L09.03" :chapter "L09" :title "9.3 渐近等价与绝对误差" :slug "l09s03" :start 28 :end 33 :equations 3 :models [{:index 5 :key "L09-033" :after 33 :title "相差越来越大也可以渐近等价" :kind "lab"}]}
+{:key "L09.04" :chapter "L09" :title "9.4 把阶乘延伸到半整数" :slug "l09s04" :start 34 :end 49 :equations 7 :models [{:index 6 :key "L09-039" :after 39 :title "Γ 递推中的边界项" :kind "lab"}
+{:index 7 :key "L09-049" :after 49 :title "把高斯积分平方再换极坐标" :kind "lab"}]}
+{:key "L09.05" :chapter "L09" :title "9.5 从高斯积分求球体积" :slug "l09s05" :start 50 :end 67 :equations 7 :models [{:index 8 :key "L09-056" :after 56 :title "由球体积微分求表面积" :kind "lab"}
+{:index 9 :key "L09-064" :after 64 :title "高斯积分决定单位球的体积" :kind "lab"}
+{:index 10 :key "L09-067" :after 67 :title "固定半径后增加偶数维度" :kind "lab"}]}
+{:key "L09.06" :chapter "L09" :title "9.6 外壳占了多少体积" :slug "l09s06" :start 68 :end 71 :equations 1 :models [{:index 11 :key "L09-070" :after 70 :title "越靠近球面, 体积越集中" :kind "lab"}]}
+{:key "L09.07" :chapter "L09" :title "9.7 对角线与随机方向" :slug "l09s07" :start 72 :end 88 :equations 6 :models [{:index 12 :key "L09-074" :after 74 :title "对角线几乎垂直于每条轴" :kind "lab"}
+{:index 13 :key "L09-082" :after 82 :title "两次计算第三条边" :kind "lab"}
+{:index 14 :key "L09-087" :after 87 :title "随机对角线夹角的精确分布" :kind "lab"}]}
+{:key "L09.08" :chapter "L09" :title "9.8 中心球何时穿出立方体" :slug "l09s08" :start 89 :end 101 :equations 4 :models [{:index 15 :key "L09-100" :after 100 :title "中心球能否超出外框" :kind "lab"}]}
+{:key "L09.09" :chapter "L09" :title "9.9 度量改变了圆的形状" :slug "l09s09" :start 102 :end 112 :equations 0 :models [{:index 16 :key "L09-106" :after 106 :title "同一方向上的三种单位圆" :kind "lab"}
+{:index 17 :key "L09-109" :after 109 :title "同一段绕行在三种度量下" :kind "lab"}]}
+{:key "L10.01" :chapter "L10" :title "10.1 信源、信道与噪声" :slug "l10s01" :start 1 :end 12 :equations 0 :models [{:index 0 :key "L10-010" :after 10 :title "传输和存储共用一个信道模型" :kind "lab"}]}
+{:key "L10.02" :chapter "L10" :title "10.2 唯一解码与前缀树" :slug "l10s02" :start 13 :end 31 :equations 5 :models [{:index 1 :key "L10-020" :after 20 :title "0011 究竟包含几个符号" :kind "lab"}
+{:index 2 :key "L10-030" :after 30 :title "沿图 10.2 逐位解码" :kind "lab"}]}
+{:key "L10.03" :chapter "L10" :title "10.3 码字反转后的等待" :slug "l10s03" :start 32 :end 34 :equations 1 :models [{:index 3 :key "L10-034" :after 34 :title "唯一解码也可能要等到结尾" :kind "lab"}]}
+{:key "L10.04" :chapter "L10" :title "10.4 两棵树的平均码长" :slug "l10s04" :start 35 :end 54 :equations 7 :models [{:index 4 :key "L10-042" :after 42 :title "两棵五符号树的路径" :kind "lab"}
+{:index 5 :key "L10-048" :after 48 :title "频率不均时的编码成本" :kind "lab"}
+{:index 6 :key "L10-054" :after 54 :title "等概率的五符号报文" :kind "lab"}]}
+{:key "L10.05" :chapter "L10" :title "10.5 Kraft 不等式与 McMillan 证明" :slug "l10s05" :start 55 :end 68 :equations 4 :models [{:index 7 :key "L10-060" :after 60 :title "Kraft 不等式的归纳步" :kind "lab"}
+{:index 8 :key "L10-067" :after 67 :title "McMillan 的反证" :kind "lab"}]}
+{:key "L10.06" :chapter "L10" :title "10.6 可行码长、逗号码与构造" :slug "l10s06" :start 69 :end 83 :equations 6 :models [{:index 9 :key "L10-073" :after 73 :title "四个码长能否放下" :kind "lab"}
+{:index 10 :key "L10-078" :after 78 :title "逗号码如何用完最后一条分支" :kind "lab"}
+{:index 11 :key "L10-083" :after 83 :title "按二进小数构造八个叶子" :kind "lab"}]}
+{:key "L10.07" :chapter "L10" :title "10.7 听到的消息与说出的消息" :slug "l10s07" :start 84 :end 85 :equations 0 :models [{:index 12 :key "L10-085" :after 85 :title "把接收者的先验也画进系统" :kind "scenario"}]}
+{:key "L11.01" :chapter "L11" :title "11.1 交换论证与最短码长" :slug "l11s01" :start 1 :end 13 :equations 5 :models [{:index 0 :key "L11-012" :after 12 :title "把长码让给较少出现的符号" :kind "lab"}]}
+{:key "L11.02" :chapter "L11" :title "11.2 五符号的两种 Huffman 树" :slug "l11s02" :start 14 :end 21 :equations 0 :models [{:index 1 :key "L11-015" :after 15 :title "五个叶子的合并队列" :kind "lab"}
+{:index 2 :key "L11-021" :after 21 :title "相同均值, 两种树形" :kind "lab"}]}
+{:key "L11.03" :chapter "L11" :title "11.3 八个频数和编码代价" :slug "l11s03" :start 22 :end 29 :equations 2 :models [{:index 3 :key "L11-025" :after 25 :title "原式的 155 位能用前缀码实现吗" :kind "lab"}
+{:index 4 :key "L11-027" :after 27 :title "重新合并八个符号的频数" :kind "lab"}
+{:index 5 :key "L11-028" :after 28 :title "备份文件多大才值得压缩" :kind "lab"}]}
+{:key "L11.04" :chapter "L11" :title "11.4 从均匀分布到逗号码" :slug "l11s04" :start 30 :end 33 :equations 0 :models [{:index 6 :key "L11-032" :after 32 :title "等概率码和逗号码的分界" :kind "lab"}
+{:index 7 :key "L11-033" :after 33 :title "同样多的符号, 多长的报文" :kind "lab"}]}
+{:key "L11.05" :chapter "L11" :title "11.5 奇偶校验的能力与盲点" :slug "l11s05" :start 34 :end 40 :equations 1 :models [{:index 8 :key "L11-036" :after 36 :title "四个数据位加一位偶校验" :kind "lab"}
+{:index 9 :key "L11-039" :after 39 :title "二项噪声下的漏检" :kind "lab"}
+{:index 10 :key "L11-040" :after 40 :title "重发能否消除故障" :kind "scenario"}]}
+{:key "L11.06" :chapter "L11" :title "11.6 继电器与恒重码" :slug "l11s06" :start 41 :end 42 :equations 0 :models [{:index 11 :key "L11-042" :after 42 :title "五取二与七取三继电器" :kind "lab"}]}
+{:key "L11.07" :chapter "L11" :title "11.7 加权校验与人工录入" :slug "l11s07" :start 43 :end 49 :equations 1 :models [{:index 12 :key "L11-045" :after 45 :title "库存编号中的 67 与 76" :kind "lab"}
+{:index 13 :key "L11-047" :after 47 :title "只用加法得到加权和" :kind "lab"}]}
+{:key "L11.08" :chapter "L11" :title "11.8 ISBN 与人机界面" :slug "l11s08" :start 50 :end 52 :equations 0 :models [{:index 14 :key "L11-050" :after 50 :title "ISBN-10 的末位为何可以是 X" :kind "lab"}
+{:index 15 :key "L11-052" :after 52 :title "将菜单使用次数换成叶子权重" :kind "lab"}]}
+{:key "L12.01" :chapter "L12" :title "12.1 周末停机与多数表决" :slug "l12s01" :start 1 :end 5 :equations 0 :models [{:index 0 :key "L12-004" :after 4 :title "三台机器多数表决" :kind "lab"}]}
+{:key "L12.02" :chapter "L12" :title "12.2 矩形、三角形和立方体" :slug "l12s02" :start 6 :end 12 :equations 1 :models [{:index 1 :key "L12-007" :after 7 :title "用交叉校验定位故障" :kind "lab"}
+{:index 2 :key "L12-008" :after 8 :title "固定 36 个数据位怎样排" :kind "lab"}
+{:index 3 :key "L12-009" :after 9 :title "两个出错格子为什么会混淆" :kind "lab"}
+{:index 4 :key "L12-012" :after 12 :title "三角形和高维阵列的开销" :kind "lab"}]}
+{:key "L12.03" :chapter "L12" :title "12.3 把错误位置写成二进制" :slug "l12s03" :start 13 :end 19 :equations 0 :models [{:index 5 :key "L12-014" :after 14 :title "把没有出错也算一种情况" :kind "lab"}
+{:index 6 :key "L12-019" :after 19 :title "位置编号就是校验列" :kind "lab"}]}
+{:key "L12.04" :chapter "L12" :title "12.4 四个消息位和三个校验位" :slug "l12s04" :start 20 :end 30 :equations 3 :models [{:index 7 :key "L12-028" :after 28 :title "复现 1001 的编码与第六位纠错" :kind "lab"}
+{:index 8 :key "L12-030" :after 30 :title "把校验位移到末尾" :kind "lab"}]}
+{:key "L12.05" :chapter "L12" :title "12.5 再加一位检出双错" :slug "l12s05" :start 31 :end 33 :equations 0 :models [{:index 9 :key "L12-032" :after 32 :title "附加总校验位后识别双错" :kind "lab"}
+{:index 10 :key "L12-033" :after 33 :title "长块节省冗余也增加多错风险" :kind "lab"}]}
+{:key "L12.06" :chapter "L12" :title "12.6 把码字看作立方体顶点" :slug "l12s06" :start 34 :end 40 :equations 0 :models [{:index 11 :key "L12-038" :after 38 :title "按三位立方体顶点分层" :kind "lab"}]}
+{:key "L12.07" :chapter "L12" :title "12.7 球体积和可装入的码字数" :slug "l12s07" :start 41 :end 45 :equations 1 :models [{:index 12 :key "L12-041" :after 41 :title "少纠一位能多检出几层错误" :kind "lab"}
+{:index 13 :key "L12-045" :after 45 :title "离散球为什么不能重叠" :kind "lab"}]}
+{:key "L12.08" :chapter "L12" :title "12.8 从维护现场看发现过程" :slug "l12s08" :start 46 :end 54 :equations 0 :models [{:index 14 :key "L12-048" :after 48 :title "Morris 交换局的维护记录" :kind "scenario"}
+{:index 15 :key "L12-052" :after 52 :title "从受挫到计数证明" :kind "scenario"}]}
+{:key "L13.01" :chapter "L13" :title "13.1 为什么信息量取对数" :slug "l13s01" :start 1 :end 16 :equations 6 :models [{:index 0 :key "L13-009" :after 9 :title "独立选择为什么相加" :kind "lab"}
+{:index 1 :key "L13-016" :after 16 :title "从整数次幂到有理指数" :kind "lab"}]}
+{:key "L13.02" :chapter "L13" :title "13.2 惊奇程度和平均信息量" :slug "l13s02" :start 17 :end 21 :equations 1 :models [{:index 2 :key "L13-018" :after 18 :title "同一句话带来不同的惊奇" :kind "lab"}
+{:index 3 :key "L13-021" :after 21 :title "用概率对惊奇加权" :kind "lab"}]}
+{:key "L13.03" :chapter "L13" :title "13.3 Gibbs 不等式和最大熵" :slug "l13s03" :start 22 :end 31 :equations 4 :models [{:index 4 :key "L13-026" :after 26 :title "图 13.1 的对数切线" :kind "lab"}
+{:index 5 :key "L13-028" :after 28 :title "把切线不等式逐项相加" :kind "lab"}
+{:index 6 :key "L13-031" :after 31 :title "等概率是否真的最大" :kind "lab"}]}
+{:key "L13.04" :chapter "L13" :title "13.4 伪概率和无噪声编码下界" :slug "l13s04" :start 32 :end 40 :equations 4 :models [{:index 7 :key "L13-040" :after 40 :title "从码长构造伪概率" :kind "lab"}]}
+{:key "L13.05" :chapter "L13" :title "13.5 二元信道的容量" :slug "l13s05" :start 41 :end 50 :equations 4 :models [{:index 8 :key "L13-046" :after 46 :title "二元对称信道为何损失 H(Q) 位" :kind "lab"}
+{:index 9 :key "L13-050" :after 50 :title "把每位保留量换成消息数" :kind "lab"}]}
+{:key "L13.06" :chapter "L13" :title "13.6 发送球和接收球" :slug "l13s06" :start 51 :end 60 :equations 1 :models [{:index 10 :key "L13-055" :after 55 :title "发端球的漏出概率" :kind "lab"}
+{:index 11 :key "L13-060" :after 60 :title "接收球中的四种情形" :kind "lab"}]}
+{:key "L13.07" :chapter "L13" :title "13.7 用事件并集控制解码错误" :slug "l13s07" :start 61 :end 72 :equations 6 :models [{:index 12 :key "L13-070" :after 70 :title "并集上界多算了什么" :kind "lab"}]}
+{:key "L13.08" :chapter "L13" :title "13.8 随机码本与球体积" :slug "l13s08" :start 73 :end 83 :equations 4 :models [{:index 13 :key "L13-079" :after 79 :title "随机码本中有其他点落入球内的概率" :kind "lab"}
+{:index 14 :key "L13-082" :after 82 :title "二项系数之和与熵指数" :kind "lab"}]}
+{:key "L13.09" :chapter "L13" :title "13.9 容量证明的最后一步" :slug "l13s09" :start 84 :end 89 :equations 2 :models [{:index 15 :key "L13-088" :after 88 :title "Taylor 上界还能留下正裕量吗" :kind "lab"}]}
+{:key "L13.10" :chapter "L13" :title "13.10 存在性和实现成本" :slug "l13s10" :start 90 :end 94 :equations 0 :models [{:index 16 :key "L13-091" :after 91 :title "存在一个好码本, 代价是多少" :kind "lab"}
+{:index 17 :key "L13-093" :after 93 :title "远距离通信中, 一块数据要纠多少错" :kind "lab"}]}
+{:key "L13.11" :chapter "L13" :title "13.11 测量工具怎样影响结论" :slug "l13s11" :start 95 :end 98 :equations 0 :models [{:index 18 :key "L13-096" :after 96 :title "测试分数和所定义的能力" :kind "scenario"}
+{:index 19 :key "L13-098" :after 98 :title "Eddington 的渔网" :kind "lab"}]}
+{:key "L14.01" :chapter "L14" :title "14.1 从继电器转型到写滤波教材" :slug "l14s01" :start 1 :end 7 :equations 0 :models [{:index 0 :key "L14-004" :after 4 :title "谁来承担技术迁移的成本" :kind "scenario"}
+{:index 1 :key "L14-007" :after 7 :title "没有交稿的合作者" :kind "scenario"}]}
+{:key "L14.02" :chapter "L14" :title "14.2 为什么选 Fourier 基底" :slug "l14s02" :start 8 :end 15 :equations 0 :models [{:index 2 :key "L14-011" :after 11 :title "平移为什么只改相位" :kind "lab"}
+{:index 3 :key "L14-013" :after 13 :title "有限样本能重建到什么程度" :kind "lab"}]}
+{:key "L14.03" :chapter "L14" :title "14.3 量化与频率折叠" :slug "l14s03" :start 16 :end 24 :equations 2 :models [{:index 4 :key "L14-017" :after 17 :title "灰度量化的阶梯" :kind "lab"}
+{:index 5 :key "L14-024" :after 24 :title "相差整圈的信号" :kind "lab"}]}
+{:key "L14.04" :chapter "L14" :title "14.4 采样率的三个现场判断" :slug "l14s04" :start 25 :end 30 :equations 1 :models [{:index 6 :key "L14-028" :after 28 :title "从 28 个方程到一次简谐振动" :kind "lab"}
+{:index 7 :key "L14-029" :after 29 :title "从量级异常追到二进制移位" :kind "lab"}
+{:index 8 :key "L14-030" :after 30 :title "让采样器完成降频" :kind "lab"}]}
+{:key "L14.05" :chapter "L14" :title "14.5 电话复用与非递归滤波" :slug "l14s05" :start 31 :end 37 :equations 2 :models [{:index 9 :key "L14-034" :after 34 :title "电话复用的两个边带" :kind "lab"}]}
+{:key "L14.06" :chapter "L14" :title "14.6 直线拟合与滑动平均" :slug "l14s06" :start 38 :end 53 :equations 6 :models [{:index 10 :key "L14-050" :after 50 :title "五点直线拟合" :kind "lab"}
+{:index 11 :key "L14-053" :after 53 :title "移动窗口怎样抑制交替噪声" :kind "lab"}]}
+{:key "L14.07" :chapter "L14" :title "14.7 二次拟合的负权重" :slug "l14s07" :start 54 :end 68 :equations 8 :models [{:index 12 :key "L14-065" :after 65 :title "消去二次项得到负权重" :kind "lab"}]}
+{:key "L14.08" :chapter "L14" :title "14.8 从对称系数到频率响应" :slug "l14s08" :start 69 :end 81 :equations 4 :models [{:index 13 :key "L14-077" :after 77 :title "两条五点滤波器的频率响应" :kind "lab"}
+{:index 14 :key "L14-080" :after 80 :title "拆开偶部和奇部" :kind "lab"}]}
+{:key "L14.09" :chapter "L14" :title "14.9 正交投影与 Bessel 界" :slug "l14s09" :start 82 :end 105 :equations 11 :models [{:index 15 :key "L14-090" :after 90 :title "正交性挑出单个 Fourier 系数" :kind "lab"}
+{:index 16 :key "L14-105" :after 105 :title "Bessel 界还剩多少能量" :kind "lab"}]}
+{:key "L15.01" :chapter "L15" :title "15.1 三点与五点平均的串联" :slug "l15s01" :start 1 :end 6 :equations 1 :models [{:index 0 :key "L15-006" :after 6 :title "串联相当于乘增益" :kind "lab"}]}
+{:key "L15.02" :chapter "L15" :title "15.2 让一个频率通过, 另一个消失" :slug "l15s02" :start 7 :end 22 :equations 5 :models [{:index 1 :key "L15-018" :after 18 :title "解出三点滤波器的两个权重" :kind "lab"}
+{:index 2 :key "L15-021" :after 21 :title "逐行计算书中三列表格" :kind "lab"}]}
+{:key "L15.03" :chapter "L15" :title "15.3 截断级数与 Gibbs 过冲" :slug "l15s03" :start 23 :end 33 :equations 1 :models [{:index 3 :key "L15-026" :after 26 :title "Michelson 的仪器出了问题吗" :kind "scenario"}
+{:index 4 :key "L15-030" :after 30 :title "首峰向跳变靠近, 超量却不消失" :kind "lab"}
+{:index 5 :key "L15-033" :after 33 :title "端点光滑性和系数衰减" :kind "lab"}]}
+{:key "L15.04" :chapter "L15" :title "15.4 Lanczos 平均与半权端点" :slug "l15s04" :start 34 :end 48 :equations 6 :models [{:index 6 :key "L15-043" :after 43 :title "Lanczos 平均后的 sigma 因子" :kind "lab"}
+{:index 7 :key "L15-048" :after 48 :title "只把两个端点改为半权" :kind "lab"}]}
+{:key "L15.05" :chapter "L15" :title "15.5 序列卷积与频域相乘" :slug "l15s05" :start 49 :end 59 :equations 4 :models [{:index 8 :key "L15-059" :after 59 :title "相乘为什么产生卷积" :kind "lab"}]}
+{:key "L15.06" :chapter "L15" :title "15.6 有限观测的频谱" :slug "l15s06" :start 60 :end 68 :equations 3 :models [{:index 9 :key "L15-068" :after 68 :title "有限观测与连续矩形窗" :kind "lab"}]}
+{:key "L15.07" :chapter "L15" :title "15.7 Hann 窗与 Hamming 窗" :slug "l15s07" :start 69 :end 80 :equations 4 :models [{:index 10 :key "L15-074" :after 74 :title "余弦窗拆成相邻三项" :kind "lab"}
+{:index 11 :key "L15-080" :after 80 :title "强谱线穿过旁瓣的程度" :kind "lab"}]}
+{:key "L15.08" :chapter "L15" :title "15.8 窗的命名与成果署名" :slug "l15s08" :start 81 :end 83 :equations 0 :models [{:index 12 :key "L15-083" :after 83 :title "Tukey 给窗函数命名" :kind "scenario"}]}
+{:key "L16.01" :chapter "L16" :title "16.1 理想响应, 截断与加窗" :slug "l16s01" :start 1 :end 9 :equations 1 :models [{:index 0 :key "L16-005" :after 5 :title "微分为何会放大噪声" :kind "lab"}
+{:index 1 :key "L16-009" :after 9 :title "追踪图 16.1 的三个设计阶段" :kind "lab"}]}
+{:key "L16.02" :chapter "L16" :title "16.2 Kaiser 设计的两个指标" :slug "l16s02" :start 10 :end 15 :equations 2 :models [{:index 2 :key "L16-015" :after 15 :title "根据容差与过渡宽度选阶" :kind "lab"}]}
+{:key "L16.03" :chapter "L16" :title "16.3 从带通系数到 Bessel 递推" :slug "l16s03" :start 16 :end 27 :equations 5 :models [{:index 3 :key "L16-018" :after 18 :title "带通与带阻的系数" :kind "lab"}
+{:index 4 :key "L16-026" :after 26 :title "不用阶乘计算 I₀" :kind "lab"}]}
+{:key "L16.04" :chapter "L16" :title "16.4 平台高度与多边缘干扰" :slug "l16s04" :start 28 :end 34 :equations 2 :models [{:index 5 :key "L16-032" :after 32 :title "窗的端点平台" :kind "lab"}
+{:index 6 :key "L16-034" :after 34 :title "用全频扫描复核经验设计" :kind "lab"}]}
+{:key "L16.05" :chapter "L16" :title "16.5 离散正交与快速变换" :slug "l16s05" :start 35 :end 38 :equations 0 :models [{:index 7 :key "L16-035" :after 35 :title "等距网格上的离散正交" :kind "lab"}
+{:index 8 :key "L16-036" :after 36 :title "蝶形复用省下多少运算" :kind "lab"}
+{:index 9 :key "L16-038" :after 38 :title "Tukey 第二次建议 FFT 时" :kind "scenario"}]}
+{:key "L16.06" :chapter "L16" :title "16.6 有限记录的功率谱" :slug "l16s06" :start 39 :end 43 :equations 0 :models [{:index 10 :key "L16-043" :after 43 :title "强迫一段记录周期延拓" :kind "lab"}]}
+{:key "L16.07" :chapter "L16" :title "16.7 去趋势, 折叠与解释的边界" :slug "l16s07" :start 44 :end 47 :equations 0 :models [{:index 11 :key "L16-044" :after 44 :title "两条谱线相加还是相消" :kind "lab"}
+{:index 12 :key "L16-045" :after 45 :title "去掉飞行趋势后还剩多少低频信号" :kind "lab"}
+{:index 13 :key "L16-046" :after 46 :title "混叠后的谱为什么变平" :kind "lab"}
+{:index 14 :key "L16-047" :after 47 :title "白谱能排除所有结构吗" :kind "scenario"}]}
+{:key "L16.08" :chapter "L16" :title "16.8 积分器的误差增长" :slug "l16s08" :start 48 :end 51 :equations 0 :models [{:index 15 :key "L16-050" :after 50 :title "恒定加速度偏差如何积累" :kind "lab"}]}
+{:key "L17.01" :chapter "L17" :title "17.1 实时因果性和稳态传递函数" :slug "l17s01" :start 1 :end 11 :equations 3 :models [{:index 0 :key "L17-004" :after 4 :title "实时与离线能看到的样本" :kind "lab"}
+{:index 1 :key "L17-011" :after 11 :title "反馈分母怎样形成" :kind "lab"}]}
+{:key "L17.02" :chapter "L17" :title "17.2 淋浴调温与反馈延迟" :slug "l17s02" :start 12 :end 14 :equations 0 :models [{:index 2 :key "L17-014" :after 14 :title "管道延迟让温差反复过零" :kind "lab"}]}
+{:key "L17.03" :chapter "L17" :title "17.3 校正公式与有限回声" :slug "l17s03" :start 15 :end 19 :equations 1 :models [{:index 3 :key "L17-017" :after 17 :title "预测器与校正器的双重反馈" :kind "lab"}
+{:index 4 :key "L17-018" :after 18 :title "递归实现也可以只有有限回声" :kind "lab"}]}
+{:key "L17.04" :chapter "L17" :title "17.4 256 道计数谱的求导" :slug "l17s04" :start 20 :end 24 :equations 0 :models [{:index 5 :key "L17-023" :after 23 :title "宽峰之上的窄峰" :kind "lab"}
+{:index 6 :key "L17-024" :after 24 :title "在已知真值上选择微分截止" :kind "lab"}]}
+{:key "L17.05" :chapter "L17" :title "17.5 自由度和跨专业协作" :slug "l17s05" :start 25 :end 29 :equations 0 :models [{:index 7 :key "L17-025" :after 25 :title "开方能否稳定计数方差" :kind "lab"}
+{:index 8 :key "L17-027" :after 27 :title "物理学家要求逐段调参数" :kind "scenario"}]}
+{:key "L17.06" :chapter "L17" :title "17.6 非线性与中值滤波" :slug "l17s06" :start 30 :end 33 :equations 0 :models [{:index 9 :key "L17-032" :after 32 :title "为什么中值能保住阶跃" :kind "lab"}]}
+{:key "L17.07" :chapter "L17" :title "17.7 分辨率和观察工具" :slug "l17s07" :start 34 :end 36 :equations 0 :models [{:index 10 :key "L17-034" :after 34 :title "时域和频域不能同时任意收紧" :kind "lab"}
+{:index 11 :key "L17-035" :after 35 :title "渔网决定能观察到的最小尺寸" :kind "lab"}]}
+{:key "L18.01" :chapter "L18" :title "18.1 仿真究竟节省了什么" :slug "l18s01" :start 1 :end 10 :equations 0 :models [{:index 0 :key "L18-007" :after 7 :title "昂贵的准备和廉价的重复" :kind "lab"}
+{:index 1 :key "L18-009" :after 9 :title "读数更细, 偏差会更小吗" :kind "lab"}]}
+{:key "L18.02" :chapter "L18" :title "18.2 专门知识和可重复计算" :slug "l18s02" :start 11 :end 15 :equations 0 :models [{:index 2 :key "L18-014" :after 14 :title "无法按比例缩小时怎样验证" :kind "scenario"}
+{:index 3 :key "L18-015" :after 15 :title "找到反复执行的那一步" :kind "lab"}]}
+{:key "L18.03" :chapter "L18" :title "18.3 天气网格与不同尺度的稳定性" :slug "l18s03" :start 16 :end 20 :equations 0 :models [{:index 4 :key "L18-017" :after 17 :title "一排空气块怎样交换温度" :kind "lab"}
+{:index 5 :key "L18-019" :after 19 :title "天气的短期分歧与长期节律" :kind "lab"}]}
+{:key "L18.04" :chapter "L18" :title "18.4 慢计算、粗模型与矛盾证据" :slug "l18s04" :start 21 :end 27 :equations 0 :models [{:index 6 :key "L18-023" :after 23 :title "一次半小时的机器时间" :kind "lab"}
+{:index 7 :key "L18-026" :after 26 :title "两套测量数据互相矛盾" :kind "scenario"}]}
+{:key "L18.05" :chapter "L18" :title "18.5 行波管和局部线性化" :slug "l18s05" :start 28 :end 30 :equations 0 :models [{:index 8 :key "L18-028" :after 28 :title "行波管中螺旋路径的轴向分量" :kind "lab"}
+{:index 9 :key "L18-029" :after 29 :title "多久检查一次线性化误差" :kind "lab"}]}
+{:key "L18.06" :chapter "L18" :title "18.6 符号相同, 解释不同" :slug "l18s06" :start 31 :end 36 :equations 1 :models [{:index 10 :key "L18-032" :after 32 :title "先把术语译成可测试行为" :kind "scenario"}
+{:index 11 :key "L18-036" :after 36 :title "状态受限和显示受限" :kind "lab"}]}
+{:key "L18.07" :chapter "L18" :title "18.7 交换局、声学阵列与中继站" :slug "l18s07" :start 37 :end 38 :equations 0 :models [{:index 12 :key "L18-037" :after 37 :title "十二个积分器放不下无限维系统" :kind "lab"}
+{:index 13 :key "L18-038" :after 38 :title "时间稳定不等于空间稳定" :kind "lab"}]}
+{:key "L18.08" :chapter "L18" :title "18.8 模型也可能预设答案" :slug "l18s08" :start 39 :end 40 :equations 0 :models [{:index 14 :key "L18-040" :after 40 :title "世界模型能产生相反结论吗" :kind "scenario"}]}
+{:key "L19.01" :chapter "L19" :title "19.1 仿真可靠还是对象可靠" :slug "l19s01" :start 1 :end 8 :equations 0 :models [{:index 0 :key "L19-006" :after 6 :title "在编程前回答可信度问题" :kind "scenario"}
+{:index 1 :key "L19-008" :after 8 :title "99.44% 究竟指什么" :kind "lab"}]}
+{:key "L19.02" :chapter "L19" :title "19.2 训练是否能够迁移" :slug "l19s02" :start 9 :end 13 :equations 0 :models [{:index 2 :key "L19-011" :after 11 :title "模拟训练中的旧习惯" :kind "scenario"}]}
+{:key "L19.03" :chapter "L19" :title "19.3 网球演示需要多少验证" :slug "l19s03" :start 14 :end 18 :equations 0 :models [{:index 3 :key "L19-015" :after 15 :title "调节无旋转网球的两个旋钮" :kind "lab"}
+{:index 4 :key "L19-016" :after 16 :title "从悬球和落球实验校核参数" :kind "lab"}
+{:index 5 :key "L19-018" :after 18 :title "参观者掌握游戏的速度" :kind "scenario"}]}
+{:key "L19.04" :chapter "L19" :title "19.4 合并数据改变了什么" :slug "l19s04" :start 19 :end 21 :equations 0 :models [{:index 6 :key "L19-019" :after 19 :title "当期消费为什么能超过当期生产" :kind "lab"}
+{:index 7 :key "L19-021" :after 21 :title "Berkeley 例子中的混合权重" :kind "lab"}]}
+{:key "L19.05" :chapter "L19" :title "19.5 简化的边界与验证数据" :slug "l19s05" :start 22 :end 23 :equations 0 :models [{:index 8 :key "L19-022" :after 22 :title "质点近似保留了什么" :kind "lab"}
+{:index 9 :key "L19-023" :after 23 :title "降雨与生长曲线能否靠一个点决定" :kind "lab"}]}
+{:key "L19.06" :chapter "L19" :title "19.6 反馈行为和多种情景" :slug "l19s06" :start 24 :end 27 :equations 0 :models [{:index 10 :key "L19-024" :after 24 :title "同一个寿命分布, 两种支付方向" :kind "scenario"}
+{:index 11 :key "L19-026" :after 26 :title "公布预测之后的行为反馈" :kind "lab"}
+{:index 12 :key "L19-027" :after 27 :title "情景范围与单点预言" :kind "scenario"}]}
+{:key "L19.07" :chapter "L19" :title "19.7 从公式到机器的录入检查" :slug "l19s07" :start 28 :end 32 :equations 0 :models [{:index 13 :key "L19-031" :after 31 :title "把重复录入改成从一张卡生成" :kind "lab"}]}
+{:key "L19.08" :chapter "L19" :title "19.8 采样、混叠与实现精度" :slug "l19s08" :start 33 :end 39 :equations 0 :models [{:index 14 :key "L19-035" :after 35 :title "刚好两点能还原一个周期吗" :kind "lab"}
+{:index 15 :key "L19-036" :after 36 :title "不同频率在样点上重合" :kind "lab"}
+{:index 16 :key "L19-037" :after 37 :title "元件偏差如何沿着多级计算积累" :kind "lab"}
+{:index 17 :key "L19-039" :after 39 :title "让真实部件参与仿真" :kind "scenario"}]}
+{:key "L20.01" :chapter "L20" :title "20.1 输入误差能传多远" :slug "l20s01" :start 1 :end 14 :equations 4 :models [{:index 0 :key "L20-008" :after 8 :title "同心圆上的方向场" :kind "lab"}
+{:index 1 :key "L20-014" :after 14 :title "先发散再收缩的误差管" :kind "lab"}]}
+{:key "L20.02" :chapter "L20" :title "20.2 从切线外推到预测校正" :slug "l20s02" :start 15 :end 19 :equations 0 :models [{:index 2 :key "L20-017" :after 17 :title "把两端斜率平均" :kind "lab"}
+{:index 3 :key "L20-019" :after 19 :title "多分量是否一起接受这一步" :kind "lab"}]}
+{:key "L20.03" :chapter "L20" :title "20.3 训练器的验收目标" :slug "l20s03" :start 20 :end 24 :equations 0 :models [{:index 4 :key "L20-024" :after 24 :title "位置相近, 加速度却不同" :kind "lab"}]}
+{:key "L20.04" :chapter "L20" :title "20.4 耦合, 反馈与灵敏度" :slug "l20s04" :start 25 :end 36 :equations 1 :models [{:index 5 :key "L20-027" :after 27 :title "两个衰减过程连接后会怎样" :kind "lab"}
+{:index 6 :key "L20-030" :after 30 :title "粗糙表格的局部误差和整体误差" :kind "lab"}
+{:index 7 :key "L20-034" :after 34 :title "Black 负反馈把精度要求放在哪里" :kind "lab"}]}
+{:key "L20.05" :chapter "L20" :title "20.5 利用不稳定性解边值问题" :slug "l20s05" :start 37 :end 44 :equations 1 :models [{:index 8 :key "L20-041" :after 41 :title "双曲正弦方程的平衡曲线" :kind "lab"}
+{:index 9 :key "L20-044" :after 44 :title "沿沙脊寻找初始斜率" :kind "lab"}]}
+{:key "L20.06" :chapter "L20" :title "20.6 随机开关与模式错觉" :slug "l20s06" :start 45 :end 49 :equations 0 :models [{:index 10 :key "L20-047" :after 47 :title "从十二个开关里挑出最像规律的一个" :kind "lab"}]}
+{:key "L20.07" :chapter "L20" :title "20.7 独立验证和盲法" :slug "l20s07" :start 50 :end 54 :equations 0 :models [{:index 11 :key "L20-052" :after 52 :title "怎样避免把模拟当作墨迹测验" :kind "scenario"}]}
+{:key "L21.01" :chapter "L21" :title "21.1 一场值得去听的讲座" :slug "l21s01" :start 1 :end 3 :equations 0 :models [{:index 0 :key "L21-002" :after 2 :title "要不要挤出时间去听光纤报告" :kind "scenario"}
+{:index 1 :key "L21-003" :after 3 :title "越过临界角" :kind "lab"}]}
+{:key "L21.02" :chapter "L21" :title "21.2 从曼哈顿管道看迁移成本" :slug "l21s02" :start 4 :end 6 :equations 0 :models [{:index 2 :key "L21-005" :after 5 :title "曼哈顿地下管道能装下几条线" :kind "lab"}]}
+{:key "L21.03" :chapter "L21" :title "21.3 光路, 包层与渐变折射率" :slug "l21s03" :start 7 :end 12 :equations 0 :models [{:index 3 :key "L21-008" :after 8 :title "斜行光线为什么晚到" :kind "lab"}
+{:index 4 :key "L21-010" :after 10 :title "外护套改变了界面" :kind "scenario"}
+{:index 5 :key "L21-012" :after 12 :title "渐变折射率怎样让光线回到中心" :kind "lab"}]}
+{:key "L21.04" :chapter "L21" :title "21.4 模式, 熔接和光放大" :slug "l21s04" :start 13 :end 17 :equations 0 :models [{:index 6 :key "L21-014" :after 14 :title "把专家争论和部署瓶颈分开" :kind "scenario"}
+{:index 7 :key "L21-015" :after 15 :title "损耗累积到接收端" :kind "lab"}
+{:index 8 :key "L21-016" :after 16 :title "光信号中继站省去了什么" :kind "scenario"}]}
+{:key "L21.05" :chapter "L21" :title "21.5 卫星与跨洋链路" :slug "l21s05" :start 18 :end 20 :equations 0 :models [{:index 9 :key "L21-019" :after 19 :title "轨道位置和角分辨率" :kind "lab"}]}
+{:key "L21.06" :chapter "L21" :title "21.6 从楼宇到芯片互连" :slug "l21s06" :start 21 :end 27 :equations 0 :models [{:index 10 :key "L21-021" :after 21 :title "大楼里的信息线路和供电线路" :kind "scenario"}
+{:index 11 :key "L21-024" :after 24 :title "芯片能从光里取到多少电" :kind "lab"}
+{:index 12 :key "L21-027" :after 27 :title "可交叉的光束与可选通的交叉点" :kind "lab"}]}
+{:key "L21.07" :chapter "L21" :title "21.7 技术预测的边界" :slug "l21s07" :start 28 :end 33 :equations 0 :models [{:index 13 :key "L21-033" :after 33 :title "家庭光纤的三重检验" :kind "scenario"}]}
+{:key "L22.01" :chapter "L22" :title "22.1 学习捷径和新奇效应" :slug "l22s01" :start 1 :end 7 :equations 0 :models [{:index 0 :key "L22-004" :after 4 :title "如何检验轻松学习的承诺" :kind "scenario"}
+{:index 1 :key "L22-007" :after 7 :title "墙壁颜色和额外关注" :kind "lab"}]}
+{:key "L22.02" :chapter "L22" :title "22.2 Stanford 自动判题与 PLATO" :slug "l22s02" :start 8 :end 12 :equations 0 :models [{:index 2 :key "L22-009" :after 9 :title "自动判题会漏掉什么" :kind "lab"}
+{:index 3 :key "L22-010" :after 10 :title "判题系统为什么消失了" :kind "scenario"}
+{:index 4 :key "L22-012" :after 12 :title "PLATO 的 10% 是一次性还是逐门累积" :kind "lab"}]}
+{:key "L22.03" :chapter "L22" :title "22.3 程序化教材和反馈训练" :slug "l22s03" :start 13 :end 17 :equations 0 :models [{:index 5 :key "L22-014" :after 14 :title "程序化书籍的分支" :kind "scenario"}
+{:index 6 :key "L22-015" :after 15 :title "让机器多练乘七" :kind "lab"}
+{:index 7 :key "L22-017" :after 17 :title "模拟器擅长训练什么" :kind "scenario"}]}
+{:key "L22.04" :chapter "L22" :title "22.4 减轻难度是否改变了目标" :slug "l22s04" :start 18 :end 23 :equations 0 :models [{:index 8 :key "L22-019" :after 19 :title "两次 125 磅等不等于一次 250 磅" :kind "lab"}
+{:index 9 :key "L22-023" :after 23 :title "自定进度的成绩单" :kind "scenario"}]}
+{:key "L22.05" :chapter "L22" :title "22.5 从坐标图到抽象模式" :slug "l22s05" :start 24 :end 32 :equations 3 :models [{:index 10 :key "L22-025" :after 25 :title "把横轴从时间换成能量" :kind "scenario"}
+{:index 11 :key "L22-032" :after 32 :title "换一个字母, 积分还认得吗" :kind "lab"}]}
+{:key "L22.06" :chapter "L22" :title "22.6 积分伪装与被推迟的代价" :slug "l22s06" :start 33 :end 36 :equations 1 :models [{:index 12 :key "L22-035" :after 35 :title "二次式背后的对数" :kind "lab"}
+{:index 13 :key "L22-036" :after 36 :title "跳过字母表的长期代价" :kind "scenario"}]}
+{:key "L22.07" :chapter "L22" :title "22.7 管理模拟的迁移边界" :slug "l22s07" :start 37 :end 39 :equations 0 :models [{:index 14 :key "L22-039" :after 39 :title "经营模拟中把什么交给机器" :kind "scenario"}]}
+{:key "L23.01" :chapter "L23" :title "23.1 数学作为清晰表达" :slug "l23s01" :start 1 :end 10 :equations 0 :models [{:index 0 :key "L23-009" :after 9 :title "一个定义能帮你判断新例子吗" :kind "scenario"}]}
+{:key "L23.02" :chapter "L23" :title "23.2 同一概念的不同记号" :slug "l23s02" :start 11 :end 15 :equations 0 :models [{:index 1 :key "L23-011" :after 11 :title "VII, 7 和 111" :kind "lab"}
+{:index 2 :key "L23-013" :after 13 :title "图 23.1 的镜像三角形" :kind "lab"}
+{:index 3 :key "L23-015" :after 15 :title "Ptolemy 的弦与正弦" :kind "lab"}]}
+{:key "L23.03" :chapter "L23" :title "23.3 发现, 创造和形式推理" :slug "l23s03" :start 16 :end 20 :equations 0 :models [{:index 4 :key "L23-020" :after 20 :title "纠错码是发现还是创造" :kind "scenario"}]}
+{:key "L23.04" :chapter "L23" :title "23.4 所有三角形都等腰吗" :slug "l23s04" :start 21 :end 26 :equations 0 :models [{:index 5 :key "L23-023" :after 23 :title "把角平分线交点放回正确位置" :kind "lab"}
+{:index 6 :key "L23-026" :after 26 :title "给图形补上遗漏的前提" :kind "scenario"}]}
+{:key "L23.05" :chapter "L23" :title "23.5 逻辑, 构造与可计算性" :slug "l23s05" :start 27 :end 34 :equations 0 :models [{:index 7 :key "L23-032" :after 32 :title "接受一个证明需要什么" :kind "scenario"}
+{:index 8 :key "L23-034" :after 34 :title "构造一个可检查的根区间" :kind "lab"}]}
+{:key "L23.06" :chapter "L23" :title "23.6 程序证明与规格" :slug "l23s06" :start 35 :end 39 :equations 0 :models [{:index 9 :key "L23-037" :after 37 :title "排序程序算不算正确" :kind "scenario"}]}
+{:key "L23.07" :chapter "L23" :title "23.7 符号的使用规则" :slug "l23s07" :start 40 :end 47 :equations 0 :models [{:index 10 :key "L23-041" :after 41 :title "两个 1 怎样相加" :kind "lab"}
+{:index 11 :key "L23-046" :after 46 :title "词典该描述还是规定用法" :kind "scenario"}]}
+{:key "L23.08" :chapter "L23" :title "23.8 从实际错误到数学运算" :slug "l23s08" :start 48 :end 53 :equations 0 :models [{:index 12 :key "L23-051" :after 51 :title "同一位翻转两次" :kind "lab"}]}
+{:key "L23.09" :chapter "L23" :title "23.9 离散符号的适用边界" :slug "l23s09" :start 54 :end 59 :equations 0 :models [{:index 13 :key "L23-057" :after 57 :title "一个 tall, 三种语境" :kind "scenario"}
+{:index 14 :key "L23-059" :after 59 :title "不完备性能够推出什么" :kind "scenario"}]}
+{:key "L24.01" :chapter "L24" :title "24.1 连续模型遇到离散谱线" :slug "l24s01" :start 1 :end 4 :equations 0 :models [{:index 0 :key "L24-004" :after 4 :title "从连续的轨道图景到可数的谱线" :kind "lab"}]}
+{:key "L24.02" :chapter "L24" :title "24.2 从黑体曲线到光电效应" :slug "l24s02" :start 5 :end 7 :equations 0 :models [{:index 1 :key "L24-005" :after 5 :title "Planck 如何避开高频发散" :kind "lab"}
+{:index 2 :key "L24-006" :after 6 :title "单个光子的能量够不够" :kind "lab"}
+{:index 3 :key "L24-007" :after 7 :title "近处拟合得好, 远处也可靠吗" :kind "lab"}]}
+{:key "L24.03" :chapter "L24" :title "24.3 同一组观测能否唯一确定理论" :slug "l24s03" :start 8 :end 10 :equations 0 :models [{:index 4 :key "L24-010" :after 10 :title "两个黑箱给出同一条输出曲线" :kind "lab"}]}
+{:key "L24.04" :chapter "L24" :title "24.4 尺度决定可见的细节" :slug "l24s04" :start 11 :end 14 :equations 0 :models [{:index 5 :key "L24-011" :after 11 :title "什么时候能分辨出阶梯" :kind "lab"}
+{:index 6 :key "L24-013" :after 13 :title "两条路径和单次落点" :kind "lab"}]}
+{:key "L24.05" :chapter "L24" :title "24.5 波包、傅里叶变换与测不准关系" :slug "l24s05" :start 15 :end 16 :equations 0 :models [{:index 7 :key "L24-016" :after 16 :title "把高斯波包压窄" :kind "lab"}]}
+{:key "L24.06" :chapter "L24" :title "24.6 随机性、信念与自由意志" :slug "l24s06" :start 17 :end 22 :equations 0 :models [{:index 8 :key "L24-020" :after 20 :title "随机就意味着自主吗" :kind "scenario"}]}
+{:key "L24.07" :chapter "L24" :title "24.7 成对测量与远距离关联" :slug "l24s07" :start 23 :end 26 :equations 0 :models [{:index 9 :key "L24-023" :after 23 :title "相关性和单端读数" :kind "lab"}
+{:index 10 :key "L24-025" :after 25 :title "何时越过 Bell 的经典界" :kind "lab"}]}
+{:key "L24.08" :chapter "L24" :title "24.8 能预测与能解释之间的距离" :slug "l24s08" :start 27 :end 32 :equations 0 :models [{:index 11 :key "L24-031" :after 31 :title "双缝图样归属于谁" :kind "scenario"}]}
+{:key "L25.01" :chapter "L25" :title "25.1 未曾做过, 就有价值吗" :slug "l25s01" :start 1 :end 6 :equations 0 :models [{:index 0 :key "L25-003" :after 3 :title "两个十位数相乘, 会撞上旧结果吗" :kind "lab"}
+{:index 1 :key "L25-005" :after 5 :title "给陌生画作和定理换一组评委" :kind "scenario"}]}
+{:key "L25.02" :chapter "L25" :title "25.2 谁来判断一个贡献" :slug "l25s02" :start 7 :end 8 :equations 0 :models [{:index 2 :key "L25-007" :after 7 :title "大陆漂移, 贡献应该记在哪一步" :kind "scenario"}
+{:index 3 :key "L25-008" :after 8 :title "磁学中的最小二乘, 方法熟悉就没有贡献吗" :kind "lab"}]}
+{:key "L25.03" :chapter "L25" :title "25.3 从准备到试错" :slug "l25s03" :start 9 :end 14 :equations 0 :models [{:index 4 :key "L25-012" :after 12 :title "卡住时要不要离开工作台" :kind "scenario"}
+{:index 5 :key "L25-014" :after 14 :title "一个看似完整的解被反例击中" :kind "scenario"}]}
+{:key "L25.04" :chapter "L25" :title "25.4 倒推答案应有的形状" :slug "l25s04" :start 15 :end 17 :equations 0 :models [{:index 6 :key "L25-015" :after 15 :title "如果已知答案应当对称" :kind "lab"}
+{:index 7 :key "L25-017" :after 17 :title "为下次思考留下一个入口" :kind "scenario"}]}
+{:key "L25.05" :chapter "L25" :title "25.5 借类比找到下一步" :slug "l25s05" :start 18 :end 20 :equations 0 :models [{:index 8 :key "L25-019" :after 19 :title "咬尾蛇的类比能走多远" :kind "scenario"}
+{:index 9 :key "L25-020" :after 20 :title "Tukey 为什么总能先想起旧工具" :kind "scenario"}]}
+{:key "L25.06" :chapter "L25" :title "25.6 限期、习惯与自信" :slug "l25s06" :start 21 :end 24 :equations 0 :models [{:index 10 :key "L25-022" :after 22 :title "公开交付日是否有效" :kind "scenario"}
+{:index 11 :key "L25-024" :after 24 :title "从一次微小的习惯变化开始" :kind "scenario"}]}
+{:key "L25.07" :chapter "L25" :title "25.7 何时放弃一个问题" :slug "l25s07" :start 25 :end 26 :equations 0 :models [{:index 12 :key "L25-025" :after 25 :title "长期问题的退出条件" :kind "scenario"}]}
+{:key "L26.01" :chapter "L26" :title "26.1 专长的边界与行话" :slug "l26s01" :start 1 :end 3 :equations 0 :models [{:index 0 :key "L26-001" :after 1 :title "专业化能抵消知识增长吗" :kind "lab"}
+{:index 1 :key "L26-003" :after 3 :title "辩论中听不懂的术语" :kind "scenario"}]}
+{:key "L26.02" :chapter "L26" :title "26.2 大陆漂移的三组证据" :slug "l26s02" :start 4 :end 7 :equations 0 :models [{:index 2 :key "L26-007" :after 7 :title "把大陆漂移的证据分开审" :kind "scenario"}]}
+{:key "L26.03" :chapter "L26" :title "26.3 不可能证明藏了哪些条件" :slug "l26s03" :start 8 :end 13 :equations 0 :models [{:index 3 :key "L26-009" :after 9 :title "33 英尺是所有提水方式的上限吗" :kind "lab"}
+{:index 4 :key "L26-012" :after 12 :title "把不可能拆成有条件的断言" :kind "scenario"}]}
+{:key "L26.04" :chapter "L26" :title "26.4 当评审的时间有限" :slug "l26s04" :start 14 :end 22 :equations 0 :models [{:index 5 :key "L26-019" :after 19 :title "向专家请教与自己成为专家" :kind "scenario"}
+{:index 6 :key "L26-020" :after 20 :title "跨界者到底带来了什么" :kind "scenario"}
+{:index 7 :key "L26-022" :after 22 :title "怎样给少数异议留出时间" :kind "lab"}]}
+{:key "L26.05" :chapter "L26" :title "26.5 人和机器如何分工" :slug "l26s05" :start 23 :end 25 :equations 0 :models [{:index 8 :key "L26-025" :after 25 :title "人机接力还是单项比赛" :kind "lab"}]}
+{:key "L26.06" :chapter "L26" :title "26.6 局部进步会把团队带到哪里" :slug "l26s06" :start 26 :end 30 :equations 0 :models [{:index 9 :key "L26-028" :after 28 :title "沿昨天的切线前进" :kind "lab"}]}
+{:key "L26.07" :chapter "L26" :title "26.7 成功经验的保质期" :slug "l26s07" :start 31 :end 35 :equations 0 :models [{:index 10 :key "L26-031" :after 31 :title "从二进制到 Fortran" :kind "scenario"}
+{:index 11 :key "L26-032" :after 32 :title "模拟计算专家的转向窗口" :kind "scenario"}]}
+{:key "L27.01" :chapter "L27" :title "27.1 寿命测试也要测试仪器" :slug "l27s01" :start 1 :end 7 :equations 0 :models [{:index 0 :key "L27-002" :after 2 :title "真空管坏了, 还是寿命台坏了" :kind "lab"}
+{:index 1 :key "L27-003" :after 3 :title "18 个月能模拟海缆的 20 年吗" :kind "lab"}
+{:index 2 :key "L27-007" :after 7 :title "试验结束时没有失效" :kind "lab"}]}
+{:key "L27.02" :chapter "L27" :title "27.2 如何发现不可能的记录" :slug "l27s02" :start 8 :end 10 :equations 0 :models [{:index 3 :key "L27-008" :after 8 :title "不存在的电话局也能接通" :kind "scenario"}
+{:index 4 :key "L27-009" :after 9 :title "新仪器的零点偏移" :kind "lab"}
+{:index 5 :key "L27-010" :after 10 :title "西部电气 18 个月库存流水" :kind "lab"}]}
+{:key "L27.03" :chapter "L27" :title "27.3 试点为什么失效" :slug "l27s03" :start 11 :end 12 :equations 0 :models [{:index 6 :key "L27-011" :after 11 :title "UNIVAC 试点究竟测了谁" :kind "scenario"}]}
+{:key "L27.04" :chapter "L27" :title "27.4 独立测量能否复现置信区间" :slug "l27s04" :start 13 :end 19 :equations 0 :models [{:index 7 :key "L27-016" :after 16 :title "两个实验室的误差条" :kind "lab"}
+{:index 8 :key "L27-019" :after 19 :title "复测落在原区间外的概率" :kind "lab"}]}
+{:key "L27.05" :chapter "L27" :title "27.5 模型误差与销售预测" :slug "l27s05" :start 20 :end 21 :equations 0 :models [{:index 9 :key "L27-020" :after 20 :title "拟合直线还是仪器有误" :kind "lab"}
+{:index 10 :key "L27-021" :after 21 :title "工程成本很精确, 订单却靠猜" :kind "lab"}]}
+{:key "L27.06" :chapter "L27" :title "27.6 金流、持股与重复计算" :slug "l27s06" :start 22 :end 24 :equations 0 :models [{:index 11 :key "L27-023" :after 23 :title "同一批黄金, 两边记录为何不同" :kind "lab"}
+{:index 12 :key "L27-024" :after 24 :title "持股会让加总重复多少" :kind "lab"}]}
+{:key "L27.07" :chapter "L27" :title "27.7 时间序列里的定义变化" :slug "l27s07" :start 25 :end 28 :equations 0 :models [{:index 13 :key "L27-027" :after 27 :title "库存重估与贫困线移动" :kind "lab"}]}
+{:key "L27.08" :chapter "L27" :title "27.8 标价与成交价" :slug "l27s08" :start 29 :end 34 :equations 0 :models [{:index 14 :key "L27-030" :after 30 :title "标价不变, 折扣却有周期" :kind "lab"}]}
+{:key "L27.09" :chapter "L27" :title "27.9 抽查、问卷和汇总" :slug "l27s09" :start 35 :end 39 :equations 0 :models [{:index 15 :key "L27-036" :after 36 :title "全查和抽查, 固定工时怎么分" :kind "lab"}
+{:index 16 :key "L27-038" :after 38 :title "问卷平均值代表了谁" :kind "scenario"}
+{:index 17 :key "L27-039" :after 39 :title "偏态分布中的典型值" :kind "lab"}]}
+{:key "L27.10" :chapter "L27" :title "27.10 观察者、匿名回答与抽样框" :slug "l27s10" :start 40 :end 45 :equations 0 :models [{:index 18 :key "L27-042" :after 42 :title "抛硬币保护回答者" :kind "lab"}
+{:index 19 :key "L27-043" :after 43 :title "电话名单抽样会翻转结果吗" :kind "lab"}]}
+{:key "L28.01" :chapter "L28" :title "28.1 从石块到教堂" :slug "l28s01" :start 1 :end 6 :equations 0 :models [{:index 0 :key "L28-001" :after 1 :title "站在工地的三个位置" :kind "scenario"}
+{:index 1 :key "L28-005" :after 5 :title "同一堂课的三个时间尺度" :kind "scenario"}]}
+{:key "L28.02" :chapter "L28" :title "28.2 放大器改好之后, 系统为什么失真" :slug "l28s02" :start 7 :end 12 :equations 1 :models [{:index 2 :key "L28-011" :after 11 :title "用相图给模拟计算机做整机验收" :kind "lab"}
+{:index 3 :key "L28-012" :after 12 :title "新放大器通过了单项测试" :kind "scenario"}]}
+{:key "L28.03" :chapter "L28" :title "28.3 一门好课与一套好课程" :slug "l28s03" :start 13 :end 18 :equations 0 :models [{:index 4 :key "L28-014" :after 14 :title "突击复习与间隔练习" :kind "lab"}
+{:index 5 :key "L28-016" :after 16 :title "复数、归纳法和特征值之间的空档" :kind "scenario"}]}
+{:key "L28.04" :chapter "L28" :title "28.4 铁路和电话网的接口" :slug "l28s04" :start 19 :end 23 :equations 0 :models [{:index 6 :key "L28-021" :after 21 :title "电话网络多接一位用户" :kind "lab"}]}
+{:key "L28.05" :chapter "L28" :title "28.5 为变更和过载留出空间" :slug "l28s05" :start 24 :end 30 :equations 0 :models [{:index 7 :key "L28-024" :after 24 :title "系统还没装完, 现场变更已经来了" :kind "scenario"}
+{:index 8 :key "L28-030" :after 30 :title "交换台过载时会怎样" :kind "lab"}]}
+{:key "L28.06" :chapter "L28" :title "28.6 专家团队与整体目标" :slug "l28s06" :start 31 :end 35 :equations 0 :models [{:index 9 :key "L28-035" :after 35 :title "Westerman 的专家团队" :kind "scenario"}]}
+{:key "L28.07" :chapter "L28" :title "28.7 解法会反过来改变问题" :slug "l28s07" :start 36 :end 40 :equations 0 :models [{:index 10 :key "L28-036" :after 36 :title "解决拥堵之后, 需求还会不变吗" :kind "lab"}
+{:index 11 :key "L28-038" :after 38 :title "客户给出的究竟是症状还是原因" :kind "scenario"}]}
+{:key "L28.08" :chapter "L28" :title "28.8 怎样练习找对问题" :slug "l28s08" :start 41 :end 46 :equations 0 :models [{:index 12 :key "L28-045" :after 45 :title "从单件验收到系统目的" :kind "scenario"}]}
+{:key "L29.01" :chapter "L29" :title "29.1 短期账面与长期选择" :slug "l29s01" :start 1 :end 2 :equations 0 :models [{:index 0 :key "L29-002" :after 2 :title "只看本季, 哪个方案会赢" :kind "lab"}]}
+{:key "L29.02" :chapter "L29" :title "29.2 初始分数改变冒险动机" :slug "l29s02" :start 3 :end 6 :equations 0 :models [{:index 1 :key "L29-005" :after 5 :title "起分 95, 50 还是 20" :kind "lab"}]}
+{:key "L29.03" :chapter "L29" :title "29.3 考试在测谁" :slug "l29s03" :start 7 :end 10 :equations 0 :models [{:index 2 :key "L29-007" :after 7 :title "删掉和总分关联不高的题" :kind "scenario"}
+{:index 3 :key "L29-010" :after 10 :title "同一批学生, 换一张卷子" :kind "lab"}]}
+{:key "L29.04" :chapter "L29" :title "29.4 量表的动态范围与信息量" :slug "l29s04" :start 11 :end 12 :equations 0 :models [{:index 4 :key "L29-011" :after 11 :title "同样投一票, 影响力相等吗" :kind "lab"}
+{:index 5 :key "L29-012" :after 12 :title "成绩单究竟传了多少比特" :kind "lab"}]}
+{:key "L29.05" :chapter "L29" :title "29.5 早期筛选留下了谁" :slug "l29s05" :start 13 :end 18 :equations 0 :models [{:index 6 :key "L29-014" :after 14 :title "会做细节的人, 会被选去做什么" :kind "scenario"}
+{:index 7 :key "L29-018" :after 18 :title "相似偏好如何逐代放大" :kind "lab"}]}
+{:key "L29.06" :chapter "L29" :title "29.6 尺度如何改变印象" :slug "l29s06" :start 19 :end 23 :equations 0 :models [{:index 8 :key "L29-022" :after 22 :title "线性尺和对数尺看同一个变化" :kind "lab"}]}
+{:key "L29.07" :chapter "L29" :title "29.7 当人们开始适应考核" :slug "l29s07" :start 24 :end 27 :equations 0 :models [{:index 9 :key "L29-024" :after 24 :title "机时规则公布之后" :kind "scenario"}
+{:index 10 :key "L29-025" :after 25 :title "依次检查能代表整体准备程度吗" :kind "scenario"}]}
+{:key "L29.08" :chapter "L29" :title "29.8 层层上报与跨季挪用" :slug "l29s08" :start 28 :end 30 :equations 0 :models [{:index 11 :key "L29-029" :after 29 :title "季度末提前拿走下一批零件" :kind "lab"}
+{:index 12 :key "L29-030" :after 30 :title "能力评级能直接当成概率吗" :kind "scenario"}]}
+{:key "L29.09" :chapter "L29" :title "29.9 人的判断与代码行数" :slug "l29s09" :start 31 :end 36 :equations 0 :models [{:index 13 :key "L29-032" :after 32 :title "手算相移与机器方法" :kind "scenario"}
+{:index 14 :key "L29-034" :after 34 :title "删掉重复代码, 绩效反而下降" :kind "lab"}]}
+{:key "L30.01" :chapter "L30" :title "30.1 运气能解释反复出现的成果吗" :slug "l30s01" :start 1 :end 8 :equations 0 :models [{:index 0 :key "L30-005" :after 5 :title "如果成功全靠运气" :kind "scenario"}
+{:index 1 :key "L30-007" :after 7 :title "同一办公室, 两次独立突破" :kind "lab"}]}
+{:key "L30.02" :chapter "L30" :title "30.2 从 Pfann 的难题看见潜力" :slug "l30s02" :start 9 :end 11 :equations 0 :models [{:index 2 :key "L30-011" :after 11 :title "Pfann 带着区熔问题走进办公室" :kind "scenario"}]}
+{:key "L30.03" :chapter "L30" :title "30.3 化学家餐桌上的三个问题" :slug "l30s03" :start 12 :end 15 :equations 0 :models [{:index 3 :key "L30-013" :after 13 :title "化学家午餐桌上的三次追问" :kind "scenario"}]}
+{:key "L30.04" :chapter "L30" :title "30.4 名望、开门与研究条件" :slug "l30s04" :start 16 :end 17 :equations 0 :models [{:index 4 :key "L30-016" :after 16 :title "有了声望之后还肯做小题目吗" :kind "scenario"}
+{:index 5 :key "L30-017" :after 17 :title "办公室的门开多久" :kind "lab"}]}
+{:key "L30.05" :chapter "L30" :title "30.5 把缺少人手变成一个工具问题" :slug "l30s05" :start 18 :end 20 :equations 0 :models [{:index 6 :key "L30-018" :after 18 :title "没有大批程序员时, 要不要造工具" :kind "lab"}
+{:index 7 :key "L30-019" :after 19 :title "仿真交付的是数字还是一种方法" :kind "scenario"}]}
+{:key "L30.06" :chapter "L30" :title "30.6 Tukey 与知识的复利" :slug "l30s06" :start 21 :end 22 :equations 0 :models [{:index 8 :key "L30-022" :after 22 :title "知识的复利需要多久才翻倍" :kind "lab"}]}
+{:key "L30.07" :chapter "L30" :title "30.7 星期五下午的思考时间" :slug "l30s07" :start 23 :end 24 :equations 0 :models [{:index 9 :key "L30-023" :after 23 :title "星期五下午变成多少次完整思考" :kind "lab"}]}
+{:key "L30.08" :chapter "L30" :title "30.8 保留怀疑和一张待解题单" :slug "l30s08" :start 25 :end 26 :equations 0 :models [{:index 10 :key "L30-025" :after 25 :title "一边相信, 一边怀疑" :kind "scenario"}
+{:index 11 :key "L30-026" :after 26 :title "把 10 到 20 个悬题变成线索清单" :kind "scenario"}]}
+{:key "L30.09" :chapter "L30" :title "30.9 把一次解答变成可复用的方法" :slug "l30s09" :start 27 :end 29 :equations 0 :models [{:index 12 :key "L30-028" :after 28 :title "把解答写成别人能接着做的形式" :kind "scenario"}]}
+{:key "L30.10" :chapter "L30" :title "30.10 使别人能够理解并使用成果" :slug "l30s10" :start 30 :end 34 :equations 0 :models [{:index 13 :key "L30-032" :after 32 :title "同一个发现, 用三种形式讲" :kind "scenario"}
+{:index 14 :key "L30-034" :after 34 :title "听完一场报告之后" :kind "scenario"}]}
+{:key "L30.11" :chapter "L30" :title "30.11 争取研究自由与回顾自己的改变" :slug "l30s11" :start 35 :end 39 :equations 0 :models [{:index 15 :key "L30-036" :after 36 :title "研究自由和最后的自我检验" :kind "scenario"}]}]
