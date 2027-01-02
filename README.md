@@ -6,7 +6,7 @@
 
 | 目标名 | 目录 | 来源仓库与提交 | Clerk 端口 | nREPL 端口 | 内容概览 |
 | --- | --- | --- | --- | --- | --- |
-| `hub` | `hub/` | 本工程索引页 | `7770` | `7870` | 全部 6 个入口的导航与状态卡片 |
+| `hub` | `hub/` | 本工程索引页 | `7770` | `7870` | 全部 6 个入口的导航与状态卡片，附 [Clerk Notebook 深度实战教程](hub/notebooks/clerk_guide.clj)（`http://127.0.0.1:7770/notebooks/clerk_guide`） |
 | `emmy-lab` | `emmy-lab/` | `zhaoyul/webdev-tutorials` (`a85360a`) | `7784` | `7884` | Emmy 数学实验室（20 个交互实验 / 17 份笔记 + 基础教程，支持离线 HTML 导出） |
 | `nature-of-code` | `nature-of-code/` | `zhaoyul/nature-of-code-clj` (`55248ae`) | `7779` | `7878` | *The Nature of Code* 中文实验书（152 练习 + 12 项目可求值解答 + Quil 交互实验） |
 | `sicm` | `sicm-emmy/` | `zhaoyul/sicm-emmy` (`b07edde`) | `7780` | `7880` | SICM 双版可视化读本（63 个力学实验 / 138 条独立导读） |

@@ -82,6 +82,11 @@
   .cn-cmd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; background: #f1f5f9; color: #0f172a; padding: 0.25rem 0.5rem; border-radius: 5px; }
   .cn-status { font-size: 0.75rem; padding: 0.15rem 0.45rem; border-radius: 999px; background: #ecfdf5; color: #047857; font-weight: 600; }
   .cn-status.miss { background: #fef2f2; color: #b91c1c; }
+  .cn-guide { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;
+              padding: 1rem 1.2rem; margin: 0 0 1.25rem; border-radius: 12px;
+              background: linear-gradient(135deg, #f0fdfa 0%, #ecfeff 100%); border: 1px solid #99f6e4; }
+  .cn-guide strong { display: block; color: #0f172a; font-size: 1rem; margin-bottom: 0.2rem; }
+  .cn-guide span { color: #0f766e; font-size: 0.86rem; }
   "])
 
 ^{::clerk/visibility {:code :hide :result :show}}
@@ -91,6 +96,11 @@
    [:h1 "Clerk Notebooks 总览"]
    [:p "汇总最近两天（2026-12-26）在 GitHub 更新的 5 套 Clerk Notebook（6 个独立入口），内容涵盖 Emmy 计算机代数与经典力学，以及多本交互式实验书。"]
    [:p "在项目根目录运行 " [:code "bb list"] " 查看清单，" [:code "bb test"] " 运行全部验证，" [:code "bb start <id>"] " 启动对应服务。"]]
+  [:div.cn-guide
+   [:div
+    [:strong "专题教程：深入浅出 Clerk Notebook（含自定义 Viewer 与 Renderer 实战）"]
+    [:span "8 章可交互笔记 · 覆盖内置 Viewer、:pred/:transform-fn/:render-fn、:require-cljs、::clerk/sync、Shadow DOM 与 iframe 沙箱"]]
+   [:a.cn-btn {:href (clerk/doc-url "notebooks/clerk_guide.clj")} "开始阅读教程 →"]]
   (into [:div.cn-grid]
         (for [{:keys [id dir title subtitle port nrepl-port command upstream highlights]} catalog
               :let [url (str "http://127.0.0.1:" port "/")

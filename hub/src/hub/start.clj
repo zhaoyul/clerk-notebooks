@@ -11,7 +11,7 @@
         index "notebooks/index.clj"
         url (str "http://127.0.0.1:" http "/")]
     (clerk/serve! {:host "127.0.0.1" :port http :browse? false
-                   :index index :paths [index]
+                   :index index :paths [index "notebooks/clerk_guide.clj"]
                    :watch-paths ["notebooks" "src"]})
     (clerk/show! index)
     (nrepl/start-server :bind "127.0.0.1" :port port)
